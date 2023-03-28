@@ -1,7 +1,5 @@
 # Guide to Gestalting Characters
 
-# _**Work in progress!**_ 
-
 ### What even is "Gestalt"?? 
 Gestalt-based multiclassing (Gestalt) is a form of multiclassing that allows you to take multiple classes in a single level. 
 
@@ -48,14 +46,12 @@ Gestalt-based multiclassing (Gestalt) is a form of multiclassing that allows you
 
 # Gestalting Your Companions
 
-Why does CascadingDragon recommend using Respec mod? 
-<details>  <summary>Click to open</summary>
+Why does CascadingDragon (author of this guide) recommend using Respec mod? 
 
-Respec mod allows you to respec your companions from level 1. This ensures that you don't get bonuses from the same level twice, as you might with the other method. It is not a requirement for gestalting companions, it's just my preferred method!
+* Respec mod allows you to respec your companions from level 1. This ensures that you don't get bonuses from the same level twice, as you might with the other method. It is not a requirement for gestalting companions, it's just my preferred method!
 
-</details>
 
-### With Barley's Respec mod 
+### With [Barley's Respec Mod](https://github.com/BarleyFlour/RespecMod)
 <details>  <summary>Click to open</summary>
 
 1. Open your UMM (default keybind: `CTRL F10`), and go to the Party subtab, and next to your character, toggle `Multiple Classes On Level-Up`
