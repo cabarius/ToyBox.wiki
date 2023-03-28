@@ -4,3 +4,4 @@ Toybox!
 - [[Frequently Asked Questions]]
 - Guides
     - [[Gestalt Guide]]
+    - [[Diagnosing Loading Problems]]
