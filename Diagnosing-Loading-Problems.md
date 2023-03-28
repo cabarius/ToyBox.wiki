@@ -12,7 +12,7 @@ Steps to figure out why your game won't load to the main menu
 ![2023-03-28 16_36_52-Pathfinder Wrath Of The Righteous](https://user-images.githubusercontent.com/91767316/228361733-9c3ef93a-7859-49f8-a789-8022123e4316.png)
 ![2023-03-28 16_37_39-](https://user-images.githubusercontent.com/91767316/228361735-7b6cf4e8-0115-45e1-99c3-de3b41a9ba81.png)
 ![2023-03-28 16_40_28-Pathfinder Wrath Of The Righteous](https://user-images.githubusercontent.com/91767316/228361736-2b6fda4c-08f3-4f3c-baaf-1e5bbab3405c.png)
-    * Within your logs, you'll want to scroll to the bottom, and then start scrolling up to the first error block you find. ([Notepad++](https://notepad-plus-plus.org/) is easier then regular Notepad for doing this). You can identify what mod is causing the issue by looking for something like this
+    * Within your logs, you'll want to scroll to the bottom, and then start scrolling up to the first error block you find. ([Notepad++](https://notepad-plus-plus.org/) is easier then regular Notepad for doing this). You can identify what mod is causing the issue by looking for something like this (If the image isn't legible, please right click it and click "view image" for increased size)
 ![error-mod](https://user-images.githubusercontent.com/91767316/228366244-484a9442-5c04-4158-971a-cea338e256ab.png)
     * Find an update / wait for an update / remove the mod, and then try loading again. You may have to repeat this step several times.
 
