@@ -1,0 +1,29 @@
+# The Game Won't Load to the Main Menu
+
+Steps to figure out why your game won't load to the main menu
+
+1. Did a new update come out? 
+    * It's possible the update broke some of the mods you are using. _**Please be patient**_, and keep an eye on yours to look for updates
+2. Check the versions of the mods you have installed. If they are for an older version of the game (or newer version for those on previous patches), they could easily stop your game from loading.
+3. Verify your game files. It helps sometimes
+4. Check your UMM installation, and see if it needs to be reinstalled or updated
+4. Look at your game logs to see what mod is stopping you from loading your game
+    * Your logs are located in the following folder `%UserProfile%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath of the Righteous\` and you are looking for `GameLogFull.txt` and `Player.log`
+![2023-03-28 16_36_52-Pathfinder Wrath Of The Righteous](https://user-images.githubusercontent.com/91767316/228361733-9c3ef93a-7859-49f8-a789-8022123e4316.png)
+![2023-03-28 16_37_39-](https://user-images.githubusercontent.com/91767316/228361735-7b6cf4e8-0115-45e1-99c3-de3b41a9ba81.png)
+![2023-03-28 16_40_28-Pathfinder Wrath Of The Righteous](https://user-images.githubusercontent.com/91767316/228361736-2b6fda4c-08f3-4f3c-baaf-1e5bbab3405c.png)
+    * Within your logs, you'll want to scroll to the bottom, and then start scrolling up to the first error block you find. ([Notepad++](https://notepad-plus-plus.org/) is easier then regular Notepad for doing this). You can identify what mod is causing the issue by looking for something like this
+![error-mod](https://user-images.githubusercontent.com/91767316/228363273-86b62f3c-3bde-488b-b8ab-79a6ef2d0e29.png)
+    * Find an update / wait for an update / remove the mod, and then try loading again. You may have to repeat this step several times.
+
+
+
+# The Game Won't Load my Save File
+
+
+
+*TODO*
+
+
+
+![error-guid](https://user-images.githubusercontent.com/91767316/228363130-455f40f3-337c-482a-bb09-a9b2f55e0571.png)
