@@ -12,6 +12,7 @@ You have all your character's classes marked as gestalt. To fix this, turn off t
 <details> <summary>Click here</summary>
 
 You had the previous issue, and then leveled the character. Follow the question above, and then click the "Fix Incorrect Main Character" button in the first tab
+
 ![Fix Incorrect Main Character](https://user-images.githubusercontent.com/91767316/228370418-9a82aed9-81d2-4343-a308-ca48137fc004.png)
 
 </details>
