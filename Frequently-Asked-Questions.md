@@ -7,3 +7,12 @@ You have all your character's classes marked as gestalt. To fix this, turn off t
 ![Party Tab Gestlat](https://user-images.githubusercontent.com/91767316/227404188-db0f2ff2-8431-4e8e-8c2b-e17a96031273.png)
 
 </details>
+
+### Why is <companion> considered the main character all of a sudden?
+<details> <summary>Click here</summary>
+
+You had the previous issue, and then leveled the character. Follow the question above, and then click the "Fix Incorrect Main Character" button in the first tab
+![Fix Incorrect Main Character](https://user-images.githubusercontent.com/91767316/228370418-9a82aed9-81d2-4343-a308-ca48137fc004.png)
+
+</details>
+
