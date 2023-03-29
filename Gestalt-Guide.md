@@ -9,7 +9,7 @@ Gestalt is an enhancement to Pathfinder multiclassing where instead of taking di
 ### ToyBox implementation
 
 
-# Gestalting your Knight Commander
+## Gestalting your Knight Commander
 
 ### From Start of New Game / Respec-ing Your Knight Commander
 <details>  <summary>Click to open</summary>
@@ -30,7 +30,7 @@ Gestalt is an enhancement to Pathfinder multiclassing where instead of taking di
 
 </details>
 
-### Without Respec-ing your Knight Commander
+## Without Respec-ing your Knight Commander
 <details>  <summary>Click to open</summary>
 
 1. Open your UMM (default keybind: `CTRL F10`), and go to the Party subtab, and next to your character, toggle `Multiple Classes On Level-Up`
@@ -50,14 +50,14 @@ Gestalt is an enhancement to Pathfinder multiclassing where instead of taking di
 
 </details>
 
-# Gestalting Your Companions
+## Gestalting Your Companions
 
 Why does CascadingDragon (author of this guide) recommend using Respec mod? 
 
 * Respec mod allows you to respec your companions from level 1. This ensures that you don't get bonuses from the same level twice, as you might with the other method. It is not a requirement for gestalting companions, it's just my preferred method!
 
 
-### With [Barley's Respec Mod](https://github.com/BarleyFlour/RespecMod)
+### Using[Barley's Respec Mod](https://github.com/BarleyFlour/RespecMod)
 <details>  <summary>Click to open</summary>
 
 1. Open your UMM (default keybind: `CTRL F10`), and go to the Party subtab, and next to your character, toggle `Multiple Classes On Level-Up`
