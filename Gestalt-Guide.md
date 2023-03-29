@@ -12,12 +12,14 @@ If you open up ToyBox's Level Up Tab and scroll to the bottom you will see optio
 <details> <summary>Click to open example</summary>
 Here in this example the Druid class is selected. When you level up and you choose a class besides Druid you will gain a level in the chosen class and gain a level in Druid.
 
+![image](https://user-images.githubusercontent.com/331144/228397053-472e69ef-7010-4a3f-b84e-8da722f6d96f.png)
+
+</details>
+
 ### Why does ToyBox separate out the Gestalt Flag and Multiclass Selection?
 <details> Take a look (click to open) at Lann in the Party Editor. You'll see that he is Level 11 and has 3 normal classes. Normally this would make him level 33 but two of the classes are marked **gestalt** which means those classes don't count as part of Lann's level. You can think of them as being folded into his primary class. <summary> </summary>
 
 ![image](https://user-images.githubusercontent.com/331144/228396686-8c5d887c-0593-49d1-a4ba-dd40e7ce354d.png)
-
-</details>
 
 </details>
 
