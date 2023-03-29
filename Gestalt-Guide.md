@@ -18,14 +18,14 @@ Here in this example the Druid class is selected. When you level up and you choo
 
 ### Why does ToyBox separate out the Gestalt Flag and Multiclass Selection?
 Take a look at Lann in the Party Editor. You'll see that he is Level 11 and has 3 normal classes. Normally this would make him level 33 but two of the classes are marked **gestalt** which means those classes don't count as part of Lann's level. You can think of them as being folded into his primary class. 
-<details><summary> click to open  </summary>
+<details><summary> click to show</summary>
 
 ![image](https://user-images.githubusercontent.com/331144/228396686-8c5d887c-0593-49d1-a4ba-dd40e7ce354d.png)
 
 </details>
 
-<details> <summary> You can check **gestalt **for a class on any existing multiclass character and it will fold that class into a gestalt multiclass that sits alongside your main progression. **NOTE** checking **gestalt** will not automatically level up the gestalt class when you level up in your main progression. To do this click on the **Config** control marked here (click to show) </summary>
-
+You can check **gestalt **for a class on any existing multiclass character and it will fold that class into a gestalt multiclass that sits alongside your main progression. **NOTE** checking **gestalt** will not automatically level up the gestalt class when you level up in your main progression. To do this click on the **Config** control marked here
+<details> <summary>  click to show </summary>
 ![image](https://user-images.githubusercontent.com/331144/228397971-b318fd03-ae27-4020-8eeb-63b0bfc3851e.png)
 
 </details>
