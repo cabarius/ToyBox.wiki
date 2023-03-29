@@ -8,7 +8,7 @@ Gestalt is an enhancement to Pathfinder multiclassing where instead of taking di
 
 If you open up ToyBox's Level Up Tab and scroll to the bottom you will see options to pick a class that you can level up along with your chosen class and the gestalt flag 
 <details> <summary>Click to open</summary>
-![image](https://user-images.githubusercontent.com/331144/228394781-5be5c0ac-4a41-4de2-a7d7-f260f05febce.png)
+![image](https://user-images.githubusercontent.com/331144/228395213-b2b276d3-02bb-48cb-b375-826805471529.png)
 </details>
 
 * **Geslalt**
