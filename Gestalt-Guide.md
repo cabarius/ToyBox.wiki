@@ -9,7 +9,7 @@ Gestalt is an enhancement to Pathfinder multiclassing where instead of taking di
 
 If you open up ToyBox's Level Up Tab and scroll to the bottom you will see options to pick a class that you can level up along with your chosen class and the gestalt flag .
 
-<details> <summary>Click to open example</summary>
+<details> <summary>click to show example</summary>
 Here in this example the Druid class is selected. When you level up and you choose a class besides Druid you will gain a level in the chosen class and gain a level in Druid.
 
 ![image](https://user-images.githubusercontent.com/331144/228397053-472e69ef-7010-4a3f-b84e-8da722f6d96f.png)
@@ -33,7 +33,7 @@ You can check **gestalt **for a class on any existing multiclass character and i
 ## Gestalting your Knight Commander
 
 ### From Start of New Game / Respec-ing Your Knight Commander
-<details>  <summary>Click to open</summary>
+<details>  <summary>Click to show</summary>
 
 1. On the main menu, open your UMM (default keybind: `CTRL F10`), and go to the Level Up subtab, and scroll down to enable `Multiple Classes On Level-Up`
 ![Level Up Tab](https://user-images.githubusercontent.com/91767316/227396683-1609b279-5270-4ff9-893a-4ac9633ebd6f.png)
@@ -52,7 +52,7 @@ You can check **gestalt **for a class on any existing multiclass character and i
 </details>
 
 ## Without Respec-ing your Knight Commander
-<details>  <summary>Click to open</summary>
+<details>  <summary>Click to show</summary>
 
 1. Open your UMM (default keybind: `CTRL F10`), and go to the Party subtab, and next to your character, toggle `Multiple Classes On Level-Up`
 ![KC Multiclass Party Tab](https://user-images.githubusercontent.com/91767316/228375924-73b384d3-1fb0-4713-95cd-103df35b9817.png)
@@ -79,7 +79,7 @@ Why does CascadingDragon (author of this guide) recommend using Respec mod?
 
 
 ### Using[Barley's Respec Mod](https://github.com/BarleyFlour/RespecMod)
-<details>  <summary>Click to open</summary>
+<details>  <summary>Click to show</summary>
 
 1. Open your UMM (default keybind: `CTRL F10`), and go to the Party subtab, and next to your character, toggle `Multiple Classes On Level-Up`
 ![KC Multiclass Party Tab](https://user-images.githubusercontent.com/91767316/228375924-73b384d3-1fb0-4713-95cd-103df35b9817.png)
@@ -96,7 +96,7 @@ Why does CascadingDragon (author of this guide) recommend using Respec mod?
 </details>
 
 ### With just Toybox
-<details>  <summary>Click to open</summary>
+<details>  <summary>Click to show</summary>
 
 1. Open your UMM (default keybind: `CTRL F10`), and go to the Party subtab, and next to your character, toggle `Multiple Classes On Level-Up`
 ![KC Multiclass Party Tab](https://user-images.githubusercontent.com/91767316/228375924-73b384d3-1fb0-4713-95cd-103df35b9817.png)
