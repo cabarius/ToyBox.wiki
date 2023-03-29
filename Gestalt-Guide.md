@@ -1,7 +1,13 @@
-# Guide to Gestalting Characters
+# Guide to Multiple Classes Per Level Up (Gestalt Characters)
+
+## Concepts
 
 ### What is this ***Gestalt*** that everyone is talking about?? 
-Gestalt-based multiclassing (Gestalt) is a form of multiclassing that allows you to take multiple classes in a single level. 
+
+Gestalt is an enhancement to Pathfinder multiclassing where instead of taking different classes sequentially, you can take more than one class as part of a single level up.
+
+### ToyBox implementation
+
 
 # Gestalting your Knight Commander
 
