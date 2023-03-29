@@ -20,7 +20,7 @@ Here in this example the Druid class is selected. When you level up and you choo
 Take a look at Lann in the Party Editor. You'll see that he is Level 11 and has 3 normal classes. Normally this would make him level 33 but two of the classes are marked **gestalt** which means those classes don't count as part of Lann's level. You can think of them as being folded into his primary class. 
 <details><summary> click to show</summary>
 
-![image](https://user-images.githubusercontent.com/331144/228396686-8c5d887c-0593-49d1-a4ba-dd40e7ce354d.png)
+![image](https://user-images.githubusercontent.com/331144/228399380-967a41dd-66b7-4445-8106-f9b6bf6e7584.png)
 
 </details>
 
