@@ -1,11 +1,11 @@
-# Guide to Multiple Classes Per Level Up (Gestalt Characters)
+# Guide To Multiple Classes Per Level Up (Gestalt Characters)
 
 ## Concepts
 
 ### What is this ***Gestalt*** that everyone is talking about?? 
 Gestalt is an enhancement to Pathfinder multiclassing where instead of taking different classes sequentially, you can take more than one class as part of a single level up.
 
-### ToyBox implementation
+### ToyBox Implementation
 
 If you open up ToyBox's Level Up Tab and scroll to the bottom you will see options to pick a class that you can level up along with your chosen class and the gestalt flag .
 
@@ -31,7 +31,7 @@ You can check **gestalt** for a class on any existing multiclass character and i
 
 </details>
 
-## Gestalting your Main Character (Knight Commander)
+## Gestalting Your Main Character (Knight Commander)
 
 You have two paths to making a gestalt main character
 #### 1 - Gestalt on Character Creation/Respec 
@@ -77,7 +77,7 @@ You have two paths to making a gestalt main character
 
 Like with your main character you can gestalt with respec or gestalt an existing companion. 
 
-### Gestalting a Companion Using Respec
+### Gestalting A Companion Using Respec
 
 **Warning** The game has a limitation on respecing companions where you are forced to take the first level in their pre-defined class. You can work around this limitation with [Barley's Respec Mod](https://github.com/BarleyFlour/RespecMod). This ensures that you don't get bonuses from the same level twice, as you might with the other method. 
 
