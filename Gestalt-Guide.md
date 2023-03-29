@@ -34,8 +34,7 @@ You can check **gestalt** for a class on any existing multiclass character and i
 ## Gestalting your Main Character (Knight Commander)
 
 You have two paths to making a gestalt main character
-* Gestalt on character creation/respec 
-<details>  <summary>Click to show</summary>
+* Gestalt on character creation/respec <details>  <summary>Click to show</summary>
 
 1. On the main menu, open your UMM (default keybind: `CTRL F10`), and go to the Level Up subtab, and scroll down to enable `Multiple Classes On Level-Up`
 ![Level Up Tab](https://user-images.githubusercontent.com/91767316/227396683-1609b279-5270-4ff9-893a-4ac9633ebd6f.png)
@@ -53,8 +52,7 @@ You have two paths to making a gestalt main character
 
 </details>
 
-* Gestalt an existing character
-<details>  <summary>Click to show</summary>
+* Gestalt an existing character <details>  <summary>Click to show</summary>
 
 1. Open your UMM (default keybind: `CTRL F10`), and go to the Party subtab, and next to your character, toggle `Multiple Classes On Level-Up`
 ![KC Multiclass Party Tab](https://user-images.githubusercontent.com/91767316/228375924-73b384d3-1fb0-4713-95cd-103df35b9817.png)
