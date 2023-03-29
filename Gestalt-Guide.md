@@ -77,7 +77,7 @@ You have two paths to making a gestalt main character
 
 Like with your main character you can gestalt with respec or gestalt an existing companion. 
 
-#### Gestalting a Companion Using Respec
+### Gestalting a Companion Using Respec
 
 **Warning** The game has a limitation on respecing companions where you are forced to take the first level in their pre-defined class. You can work around this limitation with [Barley's Respec Mod](https://github.com/BarleyFlour/RespecMod). This ensures that you don't get bonuses from the same level twice, as you might with the other method. 
 
