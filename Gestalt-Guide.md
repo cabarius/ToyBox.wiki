@@ -5,8 +5,8 @@
 ### What is this ***Gestalt*** that everyone is talking about?? 
 Gestalt is an enhancement to Pathfinder multiclassing where instead of taking different classes sequentially, you can take more than one class as part of a single level up.
 ### ToyBox implementation
-
-If you open up ToyBox's Level Up Tab and scroll to the bottom you will see options to pick a class that you can level up along with your chosen class and the gestalt flag <details> <summary> example </summary>
+<details> <summary>
+If you open up ToyBox's Level Up Tab and scroll to the bottom you will see options to pick a class that you can level up along with your chosen class and the gestalt flag  example </summary>
 ![image](https://user-images.githubusercontent.com/331144/228394781-5be5c0ac-4a41-4de2-a7d7-f260f05febce.png)
 </details>
 
