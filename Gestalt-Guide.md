@@ -24,7 +24,7 @@ Take a look at Lann in the Party Editor. You'll see that he is Level 11 and has 
 
 </details>
 
-You can check **gestalt **for a class on any existing multiclass character and it will fold that class into a gestalt multiclass that sits alongside your main progression. **NOTE** checking **gestalt** will not automatically level up the gestalt class when you level up in your main progression. To do this click on the **Config** control marked here
+You can check **gestalt** for a class on any existing multiclass character and it will fold that class into a gestalt multiclass that sits alongside your main progression. **NOTE** checking **gestalt** will not automatically level up the gestalt class when you level up in your main progression. To do this click on the **Config** control marked here
 <details> <summary>  click to show </summary>
 ![image](https://user-images.githubusercontent.com/331144/228397971-b318fd03-ae27-4020-8eeb-63b0bfc3851e.png)
 
