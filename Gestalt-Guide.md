@@ -52,6 +52,7 @@ You have two paths to making a gestalt main character
 7. Pat yourself on the back, because you just finished setting up your Knight Commander as a Gestalt! 
 
 </details>
+
 * Gestalt an existing character
 <details>  <summary>Click to show</summary>
 
