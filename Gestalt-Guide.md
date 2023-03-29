@@ -13,7 +13,7 @@ Here in this example the Druid class is selected. When you level up and you choo
 </details>
 
 * **Geslalt**
-* **Multi
+* **Multiclass Selection**
 ## Gestalting your Knight Commander
 
 ### From Start of New Game / Respec-ing Your Knight Commander
