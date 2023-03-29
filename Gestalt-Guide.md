@@ -31,7 +31,11 @@ You can check **gestalt** for a class on any existing multiclass character and i
 
 </details>
 
-## Gestalting your Knight Commander
+## Gestalting your Main Character (Knight Commander)
+
+You have two paths to making a gestalt main character
+* Gestalt on character creation/respec 
+* Gestalt an existing character
 
 ### From Start of New Game / Respec-ing Your Knight Commander
 <details>  <summary>Click to show</summary>
