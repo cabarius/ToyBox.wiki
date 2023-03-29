@@ -1,6 +1,6 @@
 # Guide to Gestalting Characters
 
-### What even is "Gestalt"?? 
+### What is this ***Gestalt*** that everyone is talking about?? 
 Gestalt-based multiclassing (Gestalt) is a form of multiclassing that allows you to take multiple classes in a single level. 
 
 # Gestalting your Knight Commander
