@@ -4,17 +4,22 @@
 
 ### What is this ***Gestalt*** that everyone is talking about?? 
 Gestalt is an enhancement to Pathfinder multiclassing where instead of taking different classes sequentially, you can take more than one class as part of a single level up.
+
 ### ToyBox implementation
 
-If you open up ToyBox's Level Up Tab and scroll to the bottom you will see options to pick a class that you can level up along with your chosen class and the gestalt flag 
-<details> <summary>Click to open</summary>
+If you open up ToyBox's Level Up Tab and scroll to the bottom you will see options to pick a class that you can level up along with your chosen class and the gestalt flag .
+
+<details> <summary>Click to open example</summary>
 Here in this example the Druid class is selected. When you level up and you choose a class besides Druid you will gain a level in the chosen class and gain a level in Druid.
 
-![image](https://user-images.githubusercontent.com/331144/228395213-b2b276d3-02bb-48cb-b375-826805471529.png)
+### Why does ToyBox separate out the Gestalt Flag and Multiclass Selection?
+<details> Take a look (click to open) at Lann in the Party Editor. You'll see that he is Level 11 and has 3 normal classes. Normally this would make him level 33 but two of the classes are marked **gestalt** which means those classes don't count as part of Lann's level. You can think of them as being folded into his primary class. <summary> </summary>
+
+![image](https://user-images.githubusercontent.com/331144/228396686-8c5d887c-0593-49d1-a4ba-dd40e7ce354d.png)
 
 </details>
-* **Geslalt**
-* **Multiclass Selection**
+
+</details>
 
 ## Gestalting your Knight Commander
 
