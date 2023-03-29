@@ -9,11 +9,13 @@ Gestalt is an enhancement to Pathfinder multiclassing where instead of taking di
 If you open up ToyBox's Level Up Tab and scroll to the bottom you will see options to pick a class that you can level up along with your chosen class and the gestalt flag 
 <details> <summary>Click to open</summary>
 Here in this example the Druid class is selected. When you level up and you choose a class besides Druid you will gain a level in the chosen class and gain a level in Druid.
-![image](https://user-images.githubusercontent.com/331144/228395213-b2b276d3-02bb-48cb-b375-826805471529.png)
-</details>
 
+![image](https://user-images.githubusercontent.com/331144/228395213-b2b276d3-02bb-48cb-b375-826805471529.png)
+
+</details>
 * **Geslalt**
 * **Multiclass Selection**
+
 ## Gestalting your Knight Commander
 
 ### From Start of New Game / Respec-ing Your Knight Commander
