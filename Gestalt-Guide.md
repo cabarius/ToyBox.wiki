@@ -75,11 +75,13 @@ You have two paths to making a gestalt main character
 
 ## Gestalting Your Companions
 
-### Using[Barley's Respec Mod](https://github.com/BarleyFlour/RespecMod)
+Like with your main character you can gestalt with respec or gestalt an existing companion. 
 
-Why does ***CascadingDragon*** (primary author of this guide) recommend using Respec mod? 
+#### Gestalting a Companion Using Respec
 
-* Respec mod allows you to respec your companions from level 1. This ensures that you don't get bonuses from the same level twice, as you might with the other method. It is not a requirement for gestalting companions, it's just my preferred method!
+**Warning** The game has a limitation on respecing companions where you are forced to take the first level in their pre-defined class. You can work around this limitation with [Barley's Respec Mod](https://github.com/BarleyFlour/RespecMod). This ensures that you don't get bonuses from the same level twice, as you might with the other method. 
+
+This is not a requirement for gestalting companions, but it is highly recommended
 
 <details>  <summary>Click to show</summary>
 
@@ -87,7 +89,7 @@ Why does ***CascadingDragon*** (primary author of this guide) recommend using Re
 ![KC Multiclass Party Tab](https://user-images.githubusercontent.com/91767316/228375924-73b384d3-1fb0-4713-95cd-103df35b9817.png)
 2. Click on the Config section, next to the `Multiple Classes On Level-Up`, and then mark the checkbox of the additional class(es) you want to multiclass in
 ![Multiclass Config Party Tab](https://user-images.githubusercontent.com/91767316/228375512-ace3490f-516e-46e9-9126-4fca5bb36f16.png)
-3. Use Respec mod to respec your companion
+3. Activate respec either with the **Respec Mod**, **ToyBox > Party > Char > Respec Button** or pay **Hilor** in game. 
 ![Respec Companion Options](https://user-images.githubusercontent.com/91767316/228377559-6e055cd1-fcf6-4403-a1d5-35cdfe2bafd9.png)
 4. Go through the level up process
 5. Confirm that the companion have 2 classes at the correct level
