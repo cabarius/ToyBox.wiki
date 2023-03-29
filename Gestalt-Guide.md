@@ -74,12 +74,12 @@ You can check **gestalt** for a class on any existing multiclass character and i
 
 ## Gestalting Your Companions
 
-Why does CascadingDragon (author of this guide) recommend using Respec mod? 
+### Using[Barley's Respec Mod](https://github.com/BarleyFlour/RespecMod)
+
+Why does ***CascadingDragon*** (primary author of this guide) recommend using Respec mod? 
 
 * Respec mod allows you to respec your companions from level 1. This ensures that you don't get bonuses from the same level twice, as you might with the other method. It is not a requirement for gestalting companions, it's just my preferred method!
 
-
-### Using[Barley's Respec Mod](https://github.com/BarleyFlour/RespecMod)
 <details>  <summary>Click to show</summary>
 
 1. Open your UMM (default keybind: `CTRL F10`), and go to the Party subtab, and next to your character, toggle `Multiple Classes On Level-Up`
@@ -96,7 +96,7 @@ Why does CascadingDragon (author of this guide) recommend using Respec mod?
 
 </details>
 
-### With just Toybox
+### Respec With Toybox
 <details>  <summary>Click to show</summary>
 
 1. Open your UMM (default keybind: `CTRL F10`), and go to the Party subtab, and next to your character, toggle `Multiple Classes On Level-Up`
