@@ -3,12 +3,9 @@
 ## Concepts
 
 ### What is this ***Gestalt*** that everyone is talking about?? 
-
 Gestalt is an enhancement to Pathfinder multiclassing where instead of taking different classes sequentially, you can take more than one class as part of a single level up.
-
 ### ToyBox implementation
-
-
+As you
 ## Gestalting your Knight Commander
 
 ### From Start of New Game / Respec-ing Your Knight Commander
