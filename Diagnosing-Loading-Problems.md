@@ -7,7 +7,7 @@ Steps to figure out why your game won't load to the main menu
 2. Check the versions of the mods you have installed. If they are for an older version of the game (or newer version for those on previous patches), they could easily stop your game from loading.
 3. Verify your game files. It helps sometimes
 4. Check your UMM installation, and see if it needs to be reinstalled or updated
-4. Look at your game logs to see what mod is stopping you from loading your game
+5. Look at your game logs to see what mod is stopping you from loading your game
     * Your logs are located in the following folder `%UserProfile%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath of the Righteous\` and you are looking for `GameLogFull.txt` and `Player.log`
 ![2023-03-28 16_36_52-Pathfinder Wrath Of The Righteous](https://user-images.githubusercontent.com/91767316/228361733-9c3ef93a-7859-49f8-a789-8022123e4316.png)
 ![2023-03-28 16_37_39-](https://user-images.githubusercontent.com/91767316/228361735-7b6cf4e8-0115-45e1-99c3-de3b41a9ba81.png)
@@ -20,10 +20,11 @@ Steps to figure out why your game won't load to the main menu
 
 # The Game Won't Load my Save File
 
-
-
-*TODO*
-
-
+1. Follow the instructions above
+2. When looking at your logs, if the error says it can't find a GUID, that likely means you are missing a mod that created a save dependency. 
+    * (If the image isn't legible, please right click it and click "view image" for increased size)
 ![error-guid](https://user-images.githubusercontent.com/91767316/228366287-70a9c9dd-7a5b-453e-9d04-2912c3da6082.png)
+    * We have a [list of known blueprint GUIDs here](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Blueprint-GUID-Database), where you can use `CTRL + F` to search for the GUID. Be advised, not all mods are included on this list
+
+
 
