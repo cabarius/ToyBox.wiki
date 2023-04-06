@@ -1,6 +1,6 @@
-# Welcome to the ToyBox wiki!
+# Welcome to the ToyBox Wiki!
 
-This wiki is currently a work in progress, please be patient. 
+This Wiki is currently a work in progress, please be patient. 
 
 ## **[Check out our FAQ here](https://github.com/cabarius/ToyBox/wiki/Frequently-Asked-Questions)**
 
