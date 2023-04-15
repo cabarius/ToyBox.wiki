@@ -9,6 +9,8 @@
 2. Start `Q1_EmberTaken`
 3. Visit the Citadel
 
+[Credit to Miniwing on Discord](https://discordapp.com/channels/645948717400064030/815735034514112512/1096789088708870245)
+
 </details>
 
 ### Secret Ending (SERIOUSLY, SPOILERS)
