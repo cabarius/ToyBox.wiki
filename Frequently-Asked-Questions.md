@@ -1,4 +1,8 @@
-WIP, no particular order
+# Table of contents
+
+- [Why is my character level 0?](#why-is-my-character-level-0)
+- [Why is <companion> considered the main character all of a sudden?](#why-is-companion-considered-the-main-character-all-of-a-sudden)
+- [Can I teleport to the skeleton merchant with Toybox?](#can-i-teleport-to-the-skeleton-merchant-with-toybox)
 
 ### Why is my character level 0? 
 <details> <summary>Click here</summary>
