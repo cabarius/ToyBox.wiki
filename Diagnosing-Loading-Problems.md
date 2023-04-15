@@ -1,3 +1,8 @@
+# Table of contents
+
+- [The Game Won't Load to the Main Menu](#the-game-wont-load-to-the-main-menu)
+- [The Game Won't Load my Save File](#the-game-wont-load-my-save-file)
+
 # The Game Won't Load to the Main Menu
 
 Steps to figure out why your game won't load to the main menu
