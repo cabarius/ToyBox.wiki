@@ -45,9 +45,10 @@ Edit this Flag to the values provided
 * `AreeluPersuasionCounter` increase to 4
 
 Add (or have already) this item in your inventory, you need 5 or 6 (depending on your choice during the ending)
+Note that the `Purple Stone Knife` counts as 1 crystal
 * `FreshNahCrystall`
 
-All details here are provided by the [the people on Reddit here!](https://old.reddit.com/r/Pathfinder_Kingmaker/comments/putl3i/cheat_guide_to_secret_aka_true_ending_what_to/)
+All details here are provided by the [the people on Reddit here!](https://old.reddit.com/r/Pathfinder_Kingmaker/comments/putl3i/cheat_guide_to_secret_aka_true_ending_what_to/) and also Kreaddy on Discord!
 
 </details>
 
