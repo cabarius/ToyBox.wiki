@@ -1,3 +1,15 @@
+# Table of contents
+
+- [Guide To Multiple Classes Per Level Up (Gestalt Characters)](#guide-to-multiple-classes-per-level-up-gestalt-characters)
+  - [Concepts](#concepts)
+    - [What is this ***Gestalt*** that everyone is talking about??](#what-is-this-gestalt-that-everyone-is-talking-about)
+    - [ToyBox Implementation](#toybox-implementation)
+    - [Why does ToyBox separate out the Gestalt Flag and Multiclass Selection?](#why-does-toybox-separate-out-the-gestalt-flag-and-multiclass-selection)
+  - [Gestalting Your Main Character (Knight Commander)](#gestalting-your-main-character-knight-commander)
+  - [Gestalting Your Companions](#gestalting-your-companions)
+    - [Gestalting A Companion Using Respec](#gestalting-a-companion-using-respec)
+    - [Gestalt Existing Companion](#gestalt-existing-companion)
+
 # Guide To Multiple Classes Per Level Up (Gestalt Characters)
 
 ## Concepts
@@ -7,25 +19,25 @@ Gestalt is an enhancement to Pathfinder multiclassing where instead of taking di
 
 ### ToyBox Implementation
 
-If you open up ToyBox's Level Up Tab and scroll to the bottom you will see options to pick a class that you can level up along with your chosen class and the gestalt flag .
+If you open up `Level Up` tab in Toybox and scroll to the bottom, you will see options to pick a class that you can level up along with your chosen class and the gestalt flag .
 
-<details> <summary>click to show example</summary>
-Here in this example the Druid class is selected. When you level up and you choose a class besides Druid you will gain a level in the chosen class and gain a level in Druid.
+<details> <summary>Click to show an example!</summary>
+Here in this example, the Druid class is selected. When you level up, and you choose a class besides Druid, you will gain a level in the chosen class and gain a level in Druid.
 
 ![image](https://user-images.githubusercontent.com/331144/228397053-472e69ef-7010-4a3f-b84e-8da722f6d96f.png)
 
 </details>
 
 ### Why does ToyBox separate out the Gestalt Flag and Multiclass Selection?
-Take a look at Lann in the Party Editor. You'll see that he is Level 11 and has 3 normal classes. Normally this would make him level 33 but two of the classes are marked **gestalt** which means those classes don't count as part of Lann's level. You can think of them as being folded into his primary class. 
-<details><summary> click to show</summary>
+Take a look at this example. Here, we have Lann in the `Party Editor`. You'll see that he is Level 11 and has 3 normal classes. Normally, this would make him level 33, but two of the classes are marked **gestalt**, which means those classes don't count as part of Lann's level. You can think of them as being folded into his primary class. 
+<details><summary>Click to show image!</summary>
 
 ![image](https://user-images.githubusercontent.com/331144/228399380-967a41dd-66b7-4445-8106-f9b6bf6e7584.png)
 
 </details>
 
-You can check **gestalt** for a class on any existing multiclass character and it will fold that class into a gestalt multiclass that sits alongside your main progression. **NOTE**: checking **gestalt** will not automatically level up the gestalt class when you level up in your main progression. To do this click on the **Config** control marked here and select the class that you previously had marked gestalt
-<details> <summary>  click to show </summary>
+You can check **gestalt** for a class on any existing multiclass character, and it will fold that class into a gestalt multiclass that sits alongside your main progression. **NOTE**: checking **gestalt** will not automatically level up the gestalt class when you level up in your main progression. To do this click on the **Config** control marked here and select the class that you previously had marked gestalt
+<details> <summary>Click to show image!</summary>
 
 ![image](https://user-images.githubusercontent.com/331144/228398892-11289cdc-7f2c-434e-a5a7-648926d53d90.png)
 
@@ -37,17 +49,17 @@ You have two paths to making a gestalt main character
 #### 1 - Gestalt on Character Creation/Respec 
 <details><summary>Click to show</summary>
 
-1. On the main menu, open your UMM (default keybind: `CTRL F10`), and go to the Level Up subtab, and scroll down to enable `Multiple Classes On Level-Up`
+1. On the main menu, open your UMM (default keybind: `CTRL F10`), and go to the `Level Up` subtab, and scroll down to enable `Multiple Classes On Level-Up`
 ![Level Up Tab](https://user-images.githubusercontent.com/91767316/227396683-1609b279-5270-4ff9-893a-4ac9633ebd6f.png)
 ![Multiclass toggle](https://user-images.githubusercontent.com/91767316/227396692-cab22695-f073-4633-b6d4-e7174955dc96.png)
 2. Go all the way through character creation like normal, until you name your character, and then name your character
 *TODO: insert photo here*
-3. Click on the Classes tab, and then mark the checkbox of the additional class(es) you want to multiclass in
+3. Click on the `Classes` tab, and then mark the checkbox of the additional class(es) you want to multiclass in
 ![2023-03-23 20_28_21-Pathfinder Wrath Of The Righteous](https://user-images.githubusercontent.com/91767316/227399061-fe96fc70-d1b2-4a4a-b717-b827b9de7eab.png)
 4. There should now be more options for you to select, so continue through character creation. 
 5. After you gain control of your character, confirm that you have 2 classes
 ![Character Level matches](https://user-images.githubusercontent.com/91767316/228372894-b974a8cf-6c00-4b7b-b2f6-96c212bfcfb3.png)
-6. Open your UMM, and go to the Level Up tab, scroll down to `Class Selection` and select your Knight Commander. Ensure the checkbox to the left of your multi-class(es) are checkmarked and that your main class is not checkmarked. Also ensure that the `Gestalt` flag next to each of your multi-class(es) are enabled
+6. Open your UMM, and go to the `Level Up` tab, scroll down to `Class Selection` and select your Knight Commander. Ensure the checkbox to the left of your multi-class(es) are checkmarked and that your main class is not checkmarked. Also ensure that the `Gestalt` flag next to each of your multi-class(es) are enabled
 ![Multiclass Config MC](https://user-images.githubusercontent.com/91767316/227400901-1624bbc3-e7d4-4464-bb7b-1e6e7aee2d61.png)
 7. Pat yourself on the back, because you just finished setting up your Knight Commander as a Gestalt! 
 
@@ -56,7 +68,7 @@ You have two paths to making a gestalt main character
 #### 2 - Gestalt an Existing Character
 <details>  <summary>Click to show</summary>
 
-1. Open your UMM (default keybind: `CTRL F10`), and go to the Party subtab, and next to your character, toggle `Multiple Classes On Level-Up`
+1. Open your UMM (default keybind: `CTRL F10`), and go to the `Party` subtab, and next to your character, toggle `Multiple Classes On Level-Up`
 ![KC Multiclass Party Tab](https://user-images.githubusercontent.com/91767316/228375924-73b384d3-1fb0-4713-95cd-103df35b9817.png)
 2. Give the character +1 level, then go through the level up process but with the class you want to gestalt in
 ![Add a level](https://user-images.githubusercontent.com/91767316/228375077-6883c991-4484-4596-b4a7-a9e44d20e0d2.png)
@@ -85,11 +97,11 @@ This is not a requirement for gestalting companions, but it is highly recommende
 
 <details>  <summary>Click to show</summary>
 
-1. Open your UMM (default keybind: `CTRL F10`), and go to the Party subtab, and next to your character, toggle `Multiple Classes On Level-Up`
+1. Open your UMM (default keybind: `CTRL F10`), and go to the `Party` subtab, and next to your character, toggle `Multiple Classes On Level-Up`
 ![KC Multiclass Party Tab](https://user-images.githubusercontent.com/91767316/228375924-73b384d3-1fb0-4713-95cd-103df35b9817.png)
 2. Click on the Config section, next to the `Multiple Classes On Level-Up`, and then mark the checkbox of the additional class(es) you want to multiclass in
 ![Multiclass Config Party Tab](https://user-images.githubusercontent.com/91767316/228375512-ace3490f-516e-46e9-9126-4fca5bb36f16.png)
-3. Activate respec either with the **Respec Mod**, **ToyBox > Party > Char > Respec Button** or pay **Hilor** in game. 
+3. Use Respec mod on your companion
 ![Respec Companion Options](https://user-images.githubusercontent.com/91767316/228377559-6e055cd1-fcf6-4403-a1d5-35cdfe2bafd9.png)
 4. Go through the level up process
 5. Confirm that the companion have 2 classes at the correct level
@@ -99,7 +111,7 @@ This is not a requirement for gestalting companions, but it is highly recommende
 
 </details>
 
-### Gestalt Existing Companinon
+### Gestalt Existing Companion
 <details>  <summary>Click to show</summary>
 
 1. Open your UMM (default keybind: `CTRL F10`), and go to the Party subtab, and next to your character, toggle `Multiple Classes On Level-Up`
