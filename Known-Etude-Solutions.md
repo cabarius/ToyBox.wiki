@@ -1,15 +1,22 @@
 Table of Contents
 - [What are Etudes](#what-are-etudes)
+- [How do I find etudes](#how-do-i-find-and-change-etudes)
 - [Current List of Etude Solutions](#current-known-solutions-will-contain-spoilers)
-  - [Ember Wayward Quest Start](#ember-wayward-quest-act-3-when-ember-gets-kidnapped)
+  - [Ember Wayward Quest Start](#ember-wayward-quest-act-3)
   - [Secret/True Ending](#secret-ending-seriously-spoilers)
   - [Having both Wenduag and Lann in your Party](#having-both-wenduaglann-in-your-party-wip-just-notes-from-onmi-in-discord)
 
 # What are etudes? 
-TODO
+Etudes are quests/quest status/conversation/flags for Wrath of the Righteous. Basically, they signify to the game that you have/have no done something, so the game can act on that. For example, there are etudes associated with if you have picked Lann or Wenduag in the beginning of the game, and depending on what you picked, the game can prepare the correct dialog for Sull. 
+
+# How do I find and change etudes?
+There are 2 ways to search for etudes. One way is in the `Search n Pick` tab of Toybox
+#todo pictures
+The other way is in the `Etude Viewer` tab of Toybox. This groups etudes and flags that are associated.
+#todo pictures
 
 # Current known solutions (will contain spoilers)
-### Ember Wayward quest (Act 3) (When Ember gets kidnapped)
+### Ember Wayward quest (Act 3)
 <details> <summary>Click here! </summary>
 
 1. Search for `Q1_Ember` in Search n Pick
