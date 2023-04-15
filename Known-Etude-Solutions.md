@@ -1,15 +1,14 @@
+Table of Contents
+- [What are Etudes](#what-are-etudes)
+- [Current List of Etude Solutions](#current-known-solutions-will-contain-spoilers)
+  - [Ember Wayward Quest Start](#ember-wayward-quest-act-3-when-ember-gets-kidnapped)
+  - [Secret/True Ending](#secret-ending-seriously-spoilers)
+  - [Having both Wenduag and Lann in your Party](#having-both-wenduaglann-in-your-party-wip-just-notes-from-onmi-in-discord)
+
 # What are etudes? 
 TODO
 
 # Current known solutions (will contain spoilers)
-<details open> <summary> List of the solutions </summary>
-
-* [Ember Wayward Quest](https://github.com/cabarius/ToyBox/wiki/Known-Etude-Solutions#ember-wayward-quest-act-3-when-ember-gets-kidnapped)
-* [Secret/True Ending](https://github.com/cabarius/ToyBox/wiki/Known-Etude-Solutions#secret-ending-seriously-spoilers)
-* [Wendy/Lann Both In Party](https://github.com/cabarius/ToyBox/wiki/Known-Etude-Solutions#having-both-wenduaglann-in-your-party-wip-just-notes-from-onmi-in-discord)
-
-</details>
-
 ### Ember Wayward quest (Act 3) (When Ember gets kidnapped)
 <details> <summary>Click here! </summary>
 
