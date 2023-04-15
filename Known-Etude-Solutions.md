@@ -39,4 +39,14 @@ Add (or have already) this item in your inventory, you need 5 or 6 (depending on
 * `FreshNahCrystall`
 
 All details here are provided by the [the people on Reddit here!](https://old.reddit.com/r/Pathfinder_Kingmaker/comments/putl3i/cheat_guide_to_secret_aka_true_ending_what_to/)
+
+</details>
+
+### Having both Wenduag/Lann in your party (WIP, just notes from Onmi in Discord)
+<details> <summary>Click here!</summary>
+
+As an aside if I was to do an official "Wenduag and Lann" mod for release I'd have to edit the Act 3 quest for Wenduag is challenging for the right to be chieftain, they have to fight, you support one as chief, but you can support Wenduag as War Chief of the tribe. and other than that Act 4 would just not Guarantee Traitor Wenduag and would include her dad no matter the route and Act 5 would Have Lann act as distraction before you and Wenduag go in. And if you do that... things can work, there's actually relatively little conflict!
+
+[From message here](https://discordapp.com/channels/645948717400064030/815735034514112512/1096798606364790824)
+
 </details>
