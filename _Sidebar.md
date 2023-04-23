@@ -5,3 +5,4 @@ Toybox!
 - Guides
     - [[Gestalt Guide]]
     - [[Diagnosing Loading Problems]]
+    - [[Known Etude Solutions]]
