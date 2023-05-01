@@ -61,7 +61,9 @@ You have two paths to making a gestalt main character
 ![Character Level matches](https://user-images.githubusercontent.com/91767316/228372894-b974a8cf-6c00-4b7b-b2f6-96c212bfcfb3.png)
 6. Open your UMM, and go to the `Level Up` tab, scroll down to `Class Selection` and select your Knight Commander. Ensure the checkbox to the left of your multi-class(es) are checkmarked and that your main class is not checkmarked. Also ensure that the `Gestalt` flag next to each of your multi-class(es) are enabled
 ![Multiclass Config MC](https://user-images.githubusercontent.com/91767316/227400901-1624bbc3-e7d4-4464-bb7b-1e6e7aee2d61.png)
-7. Pat yourself on the back, because you just finished setting up your Knight Commander as a Gestalt! 
+7. To make sure you encounter no issues leveling up pets go to 'Level Up' Tab and select 'Char Gen' under the multiclass menu and uncheck all classes 
+![image](https://user-images.githubusercontent.com/331144/235413225-56aa6163-0965-4320-bd4d-e9758e3eedcf.png)
+8. Pat yourself on the back, because you just finished setting up your Knight Commander as a Gestalt! 
 
 </details>
 
