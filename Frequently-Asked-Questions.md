@@ -12,7 +12,7 @@ You have all your character's classes marked as gestalt. To fix this, turn off t
 
 </details>
 
-### Why is <companion> considered the main character all of a sudden?
+### Why is one of the companions considered the main character all of a sudden?
 <details> <summary>Click here</summary>
 
 You had the "Why is my character level 0?" issue, and then leveled the character without fixing it. Follow the advice for that issue, and then click the "Fix Incorrect Main Character" button in the first tab
