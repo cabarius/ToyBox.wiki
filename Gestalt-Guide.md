@@ -9,6 +9,7 @@
   - [Gestalting Your Companions](#gestalting-your-companions)
     - [Gestalting A Companion Using Respec](#gestalting-a-companion-using-respec)
     - [Gestalt Existing Companion](#gestalt-existing-companion)
+  - [Gestalting an Animal Companion](#gestalting-an-animal-companion)
 
 # Guide To Multiple Classes Per Level Up (Gestalt Characters)
 
@@ -113,7 +114,7 @@ This is not a requirement for gestalting companions, but it is highly recommende
 
 </details>
 
-### Gestalt Existing Companion
+### Gestalt a Companion with Toybox only
 <details>  <summary>Click to show</summary>
 
 1. Open your UMM (default keybind: `CTRL F10`), and go to the Party subtab, and next to your character, toggle `Multiple Classes On Level-Up`
@@ -128,6 +129,27 @@ This is not a requirement for gestalting companions, but it is highly recommende
 6. Confirm that the companion have 2 classes at the correct level
 ![Character Level matches](https://user-images.githubusercontent.com/91767316/228372894-b974a8cf-6c00-4b7b-b2f6-96c212bfcfb3.png)
 7. Open your UMM, and go to the Level Up tab, scroll down to `Class Selection` and select the companion. Ensure the checkbox to the left of your multi-class(es) are ticked and that the original class is not ticked. Also ensure that the `Gestalt` flag next to each of your multi-class(es) are enabled
+![Multiclass Config MC](https://user-images.githubusercontent.com/91767316/227400901-1624bbc3-e7d4-4464-bb7b-1e6e7aee2d61.png)
+
+</details>
+
+## Gestalting an Animal Companion
+**_This is the only method for pets_**
+<details>  <summary>Click to show</summary>
+
+1. Go through the animal companion creation page like normal for the first level.
+1. Open your UMM (default keybind: `CTRL F10`), and go to the `Party` subtab, and next to your animal companion, toggle `Multiple Classes On Level-Up`
+![KC Multiclass Party Tab](https://user-images.githubusercontent.com/91767316/228375924-73b384d3-1fb0-4713-95cd-103df35b9817.png)
+2. Give the animal companion +1 level, then go through the level up process but with the class you want to gestalt in
+![Add a level](https://user-images.githubusercontent.com/91767316/228375077-6883c991-4484-4596-b4a7-a9e44d20e0d2.png)
+3. Enable your original class as "Gestalt", and then remove a level from your animal companion, and level up the new class until you are caught up
+![Primary Gestalt](https://user-images.githubusercontent.com/91767316/228376553-3b2474fc-d80c-4129-9c2e-2ffb508d2dc2.png)
+4. Uncheck mark your original class as "Gestalt", and mark your new class as "Gestalt"
+5. Click on the Config section, next to the `Multiple Classes On Level-Up`, and then mark the checkbox of the additional class(es) you want to multiclass in
+![Multiclass Config Party Tab](https://user-images.githubusercontent.com/91767316/228375512-ace3490f-516e-46e9-9126-4fca5bb36f16.png)
+6. Confirm that you have 2 classes at the correct level
+![Character Level matches](https://user-images.githubusercontent.com/91767316/228372894-b974a8cf-6c00-4b7b-b2f6-96c212bfcfb3.png)
+7. Open your UMM, and go to the Level Up tab, scroll down to `Class Selection` and select your animal companion. Ensure the checkbox to the left of your multi-class(es) are checkmarked and that your main class is not checkmarked. Also ensure that the `Gestalt` flag next to each of your multi-class(es) are enabled
 ![Multiclass Config MC](https://user-images.githubusercontent.com/91767316/227400901-1624bbc3-e7d4-4464-bb7b-1e6e7aee2d61.png)
 
 </details>
