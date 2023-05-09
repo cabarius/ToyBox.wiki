@@ -6,17 +6,33 @@ Table of Contents
   - [Ember Wayward Quest Start](#ember-wayward-quest-act-3)
   - [Secret/True Ending](#secret-ending-seriously-spoilers)
   - [Having both Wenduag and Lann in your Party](#having-both-wenduaglann-in-your-party-wip-just-notes-from-onmi-in-discord)
-  - [Save Ramian but didn't show Hulrun the Angelic Light (Act 1)](save-ramian-but-didnt-show-hulrun-the-angelic-light-act-1)
+  - [Save Ramian but didn't show Hulrun the Angelic Light (Act 1)](#save-ramian-but-didnt-show-hulrun-the-angelic-light-act-1)
+  - [Reset Any Companion Romance](#reset-any-companion-romance)
 
 # What are etudes? 
 Etudes are quests/quest status/conversation/flags for Wrath of the Righteous. Basically, they signify to the game that you have/have no done something, so the game can act on that. For example, there are etudes associated with if you have picked Lann or Wenduag in the beginning of the game, and depending on what you picked, the game can prepare the correct dialog for Sull. 
 
 # How do I find and change etudes?
 There are 2 ways to search for etudes. One way is in the `Search n Pick` tab of Toybox
-#todo pictures
+![SearchNPick](https://github.com/cabarius/ToyBox/assets/91767316/fd0eb0a4-1644-432e-b8e6-a053b5e39c7a)
 
 The other way is in the `Etude Viewer` tab of Toybox. This groups etudes and flags that are associated.
-#todo pictures
+![EtudeEditor](https://github.com/cabarius/ToyBox/assets/91767316/42810f82-6462-4664-bd3b-05994301ab1f)
+
+### Etude States
+<details> <summary>Click here!</summary>
+
+* Start
+![SearchNPick-Etude-Start](https://github.com/cabarius/ToyBox/assets/91767316/a9a69327-2c6f-438b-9756-7fcc99bfe51f)
+
+* Unstart
+![SearchNPick-Etude-Unstart](https://github.com/cabarius/ToyBox/assets/91767316/d2838033-2e21-461a-b949-d75786ef8528)
+
+* Complete
+![SearchNPick-Etude-Complete](https://github.com/cabarius/ToyBox/assets/91767316/ceb2ea7b-d4ed-4283-8095-a3bef83181c2)
+
+
+</details>
 
 # What do I do if something isn't listed here? <a name ="what-else-to-do"></a>
 
@@ -90,5 +106,19 @@ To save Ramian, you have to show Hulrun the Light of the Heavens. However, if yo
 
 Now, you should be able to talk to Hulrun (once you've talked to Ramian near the Church of Desna) and vouch for Ramian which will lead to a peaceful resolution.
 
+Credit to sgarcia90 on Github/Discord!
+
 </details>
 
+### Reset Any Companion Romance
+<details> <summary>Click here!</summary>
+
+If you find yourself failing any companion romance, here's a way to reset the entire romance (which then you'll have to go through old dialog or start other etudes/flags)
+
+* Search for `<x>Romance` where "<x>" is the character's name, i.e. `CamemilaRomance`
+
+There will be multiple results, but you should see one that's named only that.  You will need to `Complete` it if it isn't complete, and then `Start` it again, and then `Unstart` any of the other romance etudes for that companion. This will give you a fresh chance at love!
+
+Credit to CD
+
+</details>
