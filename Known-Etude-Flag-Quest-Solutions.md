@@ -5,6 +5,7 @@ Table of Contents
   - [Ember Wayward Quest Start](#ember-wayward-quest-act-3)
   - [Secret/True Ending](#secret-ending-seriously-spoilers)
   - [Having both Wenduag and Lann in your Party](#having-both-wenduaglann-in-your-party-wip-just-notes-from-onmi-in-discord)
+- [What do I do about something that isn't listed here](#what-else-to-do)
 
 # What are etudes? 
 Etudes are quests/quest status/conversation/flags for Wrath of the Righteous. Basically, they signify to the game that you have/have no done something, so the game can act on that. For example, there are etudes associated with if you have picked Lann or Wenduag in the beginning of the game, and depending on what you picked, the game can prepare the correct dialog for Sull. 
@@ -66,4 +67,19 @@ As an aside if I was to do an official "Wenduag and Lann" mod for release I'd ha
 
 [From message here](https://discordapp.com/channels/645948717400064030/815735034514112512/1096798606364790824)
 
+</details>
+
+# What do I do if something isn't listed here?
+
+<details> <summary>Click here!</summary>
+
+You can use Search 'n Pick (Flags, Etudes), the Quest Editor > Important NPCs In Local Area, and the Etude Editor to identify flags related to the NPC or quest that you are trying to fix.
+
+Here is a useful thread about companion flags which should help you fix their states.
+
+https://www.reddit.com/r/Pathfinder_Kingmaker/comments/qof5ei/major_spoilers_a_breakdown_of_the_behind_the/
+
+Please contribute any solutions you find to this page.
+Thanks
+- Narria
 </details>
