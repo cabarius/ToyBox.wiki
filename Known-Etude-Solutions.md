@@ -69,6 +69,15 @@ As an aside if I was to do an official "Wenduag and Lann" mod for release I'd ha
 
 </details>
 
+### Save Ramian but didn't show Hulrun the Angelic Light ###
+<details> <summary>Click here!</summary>
+
+To save Ramian, you have to show Hulrun the Light of the Heavens. However, if you've already started the quest 'Feud of the Faithful' and haven't already done this step, you might know that vouching for Ramian after you've talked to him will lead to Hulrun attacking you. This can be remedied by opening your Mod Manager (Ctrl+F10 by default), navigating to ToyBox, and selecting the `Etudes` tab. If you don't see the tabs, just click on the row and it will expand.
+
+When you select `Etudes`, it will take a minute or so to load all the etudes. In the `Areas` panel to the left, ensure the `All` tab is selected. Then in the right panel, expand the `ImportantNPCs_fate` block by clicking the arrow to the left of it. Then scroll down until you see `Hulrun` and expand his block. Find where it says `HulrunSeenAngelicLight`, and to the left of it there should be a button that says `Start` and to the right it should say `NotStarted` and `Can Start`. Click the `Start` button to the left.
+
+Now, you should be able to talk to Hulrun (once you've talked to Ramian near the Church of Desna) and vouch for Ramian which will lead to a peaceful resolution.
+
 # What do I do if something isn't listed here? <a name ="what-else-to-do"></a>
 
 <details> <summary>Click here!</summary>
