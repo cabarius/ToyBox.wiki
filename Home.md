@@ -8,6 +8,7 @@ This Wiki is currently a work in progress, please be patient.
 * [[Gestalt Guide]]
 * [[Diagnosing Loading Problems]]
 * [[Known Etude Solutions]]
+* [[Localization Guide]]
 
 ## Install & Setup
 1. Install the Unity Mod Manager﻿﻿.
