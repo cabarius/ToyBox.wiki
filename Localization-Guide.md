@@ -15,5 +15,7 @@ Once you modified the files, create a PR on GitHub with the changes. You don't h
 As mentioned earlier, the name of the localization file is {languageCode}.json.
 The file is saved in json format.
 There are 5 root elements, LanguageCode which saves the LanguageCode, Version which is the ToyBox version for which the most recent keys were added, Contributers which are the Contributers for that localization (feel free to add yourself when you contribute), HomePage which is a link to this GitHub and Strings which is a Dictionary containing the actual localization.
+![grafik](https://github.com/cabarius/ToyBox/assets/62178123/35acee6d-56fe-4922-9451-74ed990ee8ca)
+
 
 If you have questions, just reach out to an active contributor on GitHub or on the Owlcat Discord.
