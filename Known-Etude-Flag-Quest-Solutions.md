@@ -69,7 +69,7 @@ As an aside if I was to do an official "Wenduag and Lann" mod for release I'd ha
 
 </details>
 
-# What do I do if something isn't listed here?
+# What do I do if something isn't listed here? <a name ="what-else-to-do"></a>
 
 <details> <summary>Click here!</summary>
 
