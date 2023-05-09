@@ -6,6 +6,7 @@ Table of Contents
   - [Ember Wayward Quest Start](#ember-wayward-quest-act-3)
   - [Secret/True Ending](#secret-ending-seriously-spoilers)
   - [Having both Wenduag and Lann in your Party](#having-both-wenduaglann-in-your-party-wip-just-notes-from-onmi-in-discord)
+  - [Save Ramian but didn't show Hulrun the Angelic Light (Act 1)](save-ramian-but-didnt-show-hulrun-the-angelic-light-act-1)
 
 # What are etudes? 
 Etudes are quests/quest status/conversation/flags for Wrath of the Righteous. Basically, they signify to the game that you have/have no done something, so the game can act on that. For example, there are etudes associated with if you have picked Lann or Wenduag in the beginning of the game, and depending on what you picked, the game can prepare the correct dialog for Sull. 
