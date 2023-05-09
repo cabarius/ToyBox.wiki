@@ -1,8 +1,8 @@
 Table of Contents
 - [What are Etudes](#what-are-etudes)
 - [How do I find etudes](#how-do-i-find-and-change-etudes)
-- [Current List of Known Etude Solutions](#current-list-of-known-solutions-will-contain-spoilers)
 - [What do I do about something that isn't listed here](#what-else-to-do)
+- [Current List of Known Etude Solutions](#current-list-of-known-solutions-will-contain-spoilers)
   - [Ember Wayward Quest Start](#ember-wayward-quest-act-3)
   - [Secret/True Ending](#secret-ending-seriously-spoilers)
   - [Having both Wenduag and Lann in your Party](#having-both-wenduaglann-in-your-party-wip-just-notes-from-onmi-in-discord)
