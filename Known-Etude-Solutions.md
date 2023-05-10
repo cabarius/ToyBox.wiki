@@ -8,6 +8,7 @@ Table of Contents
   - [Having both Wenduag and Lann in your Party](#having-both-wenduaglann-in-your-party-wip-just-notes-from-onmi-in-discord)
   - [Save Ramian but didn't show Hulrun the Angelic Light (Act 1)](#save-ramian-but-didnt-show-hulrun-the-angelic-light-act-1)
   - [Reset Any Companion Romance](#reset-any-companion-romance)
+  - [Recruit Ciar on the Lich mythic path](#recruit-ciar-on-the-lich-mythic-path)
 
 # What are etudes? 
 Etudes are quests/quest status/conversation/flags for Wrath of the Righteous. Basically, they signify to the game that you have/have no done something, so the game can act on that. For example, there are etudes associated with if you have picked Lann or Wenduag in the beginning of the game, and depending on what you picked, the game can prepare the correct dialog for Sull. 
@@ -120,5 +121,21 @@ If you find yourself failing any companion romance, here's a way to reset the en
 There will be multiple results, but you should see one that's named only that.  You will need to `Complete` it if it isn't complete, and then `Start` it again, and then `Unstart` any of the other romance etudes for that companion. This will give you a fresh chance at love!
 
 Credit to CD
+
+</details>
+
+### Recruit Ciar on the Lich mythic path
+<details> <summary>Click here!</summary>
+
+In the Etude Viewer:
+
+1. Search for `MythicLich`
+2. Click `Play Scene Ziggurat CiarAttack`, by expanding the following tree `MythicLich > LichStates > ZigguratState > CiarProvocationEvent`
+3. Click on `Give Objective (Obj 3 KillCiar [Ciar Provocation])`
+4. Follow Ciar and his troops downstairs, kill everyone and Ciar, put your group away from ciar and wait for him to resurrect. Pause, then open Toybox again. 
+5. Click on `Play scene AfterFightDialogue`. Use the Evil option to raise him as an undead
+6. Teleport Back to your current hub through Toybox (Search'n'Pick, look for your Hub Area name example Nexus, find a way to teleport to the right version of it.) 
+
+Credit to this [Reddit post](https://old.reddit.com/r/Pathfinder_Kingmaker/comments/13drze7/how_to_get_ciar_lich_path_with_toybox_in_act_4/)
 
 </details>
