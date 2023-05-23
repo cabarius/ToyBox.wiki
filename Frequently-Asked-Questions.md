@@ -1,10 +1,13 @@
 # Table of contents
-<details open> <summary>Click here</summary>
+<details open> <summary>Open/close</summary>
 
 - [Why is my character level 0?](#why-is-my-character-level-0)
 - [Why is <companion> considered the main character all of a sudden?](#why-is-companion-considered-the-main-character-all-of-a-sudden)
 - [Can I teleport to the skeleton merchant with Toybox?](#can-i-teleport-to-the-skeleton-merchant-with-toybox)
-- [ Where are these Log files I'm being asked for?](#where-are-these-log-files-im-being-asked-for)
+- [Where are these Log files I'm being asked for?](#where-are-these-log-files-im-being-asked-for)
+- [How do I add a feat or ability to a character](#how-do-i-add-a-featability-to-a-character)
+- [How do I remove a feat or ability to a character?](#how-do-i-remove-a-featability-to-a-character)
+- [Something went wrong in the story, and I want to use Toybox to fix it](#something-went-wrong-in-the-story-and-i-want-to-use-toybox-to-fix-it)
 
 </details>
 
@@ -43,5 +46,34 @@ Your logs are located in the following folder `%UserProfile%\AppData\LocalLow\Ow
 ![2023-03-28 16_36_52-Pathfinder Wrath Of The Righteous](https://user-images.githubusercontent.com/91767316/228361733-9c3ef93a-7859-49f8-a789-8022123e4316.png)
 ![2023-03-28 16_37_39-](https://user-images.githubusercontent.com/91767316/228361735-7b6cf4e8-0115-45e1-99c3-de3b41a9ba81.png)
 ![2023-03-28 16_40_28-Pathfinder Wrath Of The Righteous](https://user-images.githubusercontent.com/91767316/228361736-2b6fda4c-08f3-4f3c-baaf-1e5bbab3405c.png)
+
+</details>
+
+### How do I add a feat/ability to a character?
+<details> <summary>Click here</summary>
+
+1. Go to the `Party` tab, and select the `Features` subtab for the character you want to add a feat/ability to
+![Party Tab - Features](https://github.com/cabarius/ToyBox/assets/91767316/db4034af-997b-4817-8b39-795adc4b6da1)
+2. Select the `Show All` option, and wait for blueprints to load
+![Party Tab - Features - Show All](https://github.com/cabarius/ToyBox/assets/91767316/78a4d90b-bb8f-4fd9-ac6b-9615e9ad46ee)
+3. Search for the feature/ability you want, and then click the `Add` button next to it
+![Party Tab - Features - Add](https://github.com/cabarius/ToyBox/assets/91767316/f8c926f1-dabe-45fc-b7cc-f3b9d798614a)
+
+</details>
+
+### How do I remove a feat/ability to a character?
+<details> <summary>Click here</summary>
+
+1. Go to the `Party` tab, and select the `Features` subtab for the character you want to remove a feat/ability from
+![Party Tab - Features](https://github.com/cabarius/ToyBox/assets/91767316/db4034af-997b-4817-8b39-795adc4b6da1)
+2. Search for the feature/ability you want, and then click the `Remove` button next to it
+![Party Tab - Features - Remove](https://github.com/cabarius/ToyBox/assets/91767316/4d887bfc-4ea5-41bc-8772-9956611fbca6)
+
+</details>
+
+### Something went wrong in the story, and I want to use Toybox to fix it
+<details> <summary>Click here</summary>
+
+Changing story events requires editing etudes/flags. We have a list of [Known Solutions here](https://github.com/cabarius/ToyBox/wiki/Known-Etude-Solutions), but if what you want done isn't listed, you will likely have to narrow things down and try things on your own. Changing things in the story is more of an art, and there's no way for us to know how to fix/change everything.
 
 </details>
