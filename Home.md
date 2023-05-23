@@ -31,5 +31,5 @@ This Wiki is currently a work in progress, please be patient.
 1. Copy 0ToyBox0 into the UnityModManagerFolder
 1. Launch Rogue Trader and you may need to hit ctrl+F10 to see the mod manager window
 1. Load a save or start a new game to get the most out of of the mod
-1. Warning: This is an experimental preview of ToyBox for Rogue Trader Beta. Save early and often.
-1. Note: Not all features are functional at this time. The ToyBox team is working hard to get as much working as fast as possible
+1. **Warning:** This is an experimental preview of ToyBox for Rogue Trader Beta. Save early and often.
+1. **Note:** Not all features are functional at this time. The ToyBox team is working hard to get as much working as fast as possible
