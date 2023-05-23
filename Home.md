@@ -13,7 +13,7 @@ This Wiki is currently a work in progress, please be patient.
 * [[Dialog Test Locations]]
 * [[Localization Guide]]
 
-## Install & Setup
+## Install & Setup (Wrath)
 1. Install the Unity Mod Manager﻿﻿.
 1. Install the mod using the Unity Mod Manager﻿ or extract the archive to your game's mod folder (e.g. '\Steam\steamapps\common\Pathfinder Second Adventure\Mods').
 1. Start the game and load a save or start a new save (the mod's functions can't accessed from the main menu).
@@ -22,3 +22,14 @@ This Wiki is currently a work in progress, please be patient.
 1. Important this mod is designed to be run at 1920x1080 or higher.
 1. Please set your resolution to at least 1920x1080
 1. Go to Settings tab on Unity Mod Manager to set your screen width to at least 1920 wid
+## Install & Setup (Rogue Trader)
+1. Download the ToyBox mod file and unzip
+1. If the folder is not already named 0ToyBox0 please rename it to that
+1. Launch the game at least once 
+1. Navigate to $(User)\AppData\LocalLow\Owlcat Games\WH 40000 RT\UnityModManager
+1. An example path is C:\Users\PC\AppData\LocalLow\Owlcat\WH 40000 RT\UnityModManager
+1. Copy 0ToyBox0 into the UnityModManagerFolder
+1. Launch Rogue Trader and you may need to hit ctrl+F10 to see the mod manager window
+1. Load a save or start a new game to get the most out of of the mod
+1. Warning: This is an experimental preview of ToyBox for Rogue Trader Beta. Save early and often.
+1. Note: Not all features are functional at this time. The ToyBox team is working hard to get as much working as fast as possible
