@@ -24,7 +24,7 @@ You might need to proceed to the [next FAQ](#why-is-companion-considered-the-mai
 ### Why is one of the companions considered the main character all of a sudden?
 <details> <summary>Click here</summary>
 
-You had the "[Why is my character level 0?](#why-is-my-character-level-0)" issue (see the FAQ above this one if you haven't already), and then leveled the character without fixing it. Follow the advice for that issue, and then click the "Fix Incorrect Main Character" button in the first tab
+You had the "[Why is my character level 0?](#why-is-my-character-level-0)" issue (see the FAQ above this one if you haven't already), and then leveled the character without fixing it. Follow the advice for that issue, and then click the "Fix Incorrect Main Character" button in the first tab, with both your Knight Commander and the affected companion in your party.
 
 ![Fix Incorrect Main Character](https://user-images.githubusercontent.com/91767316/228370418-9a82aed9-81d2-4343-a308-ca48137fc004.png)
 
