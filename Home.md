@@ -4,6 +4,10 @@ This Wiki is currently a work in progress, please be patient.
 
 ## **[Check out our FAQ here](https://github.com/cabarius/ToyBox/wiki/Frequently-Asked-Questions)**
 
+## Toybox
+Below are links to pages for every tab in Toybox (*currently a work in progress)
+* [[Bag of Tricks]]
+
 ## Guides
 * [[Gestalt Guide]]
 * [[Diagnosing Loading Problems]]
