@@ -2,6 +2,8 @@ Toybox!
 
 - [[Home]]
 - [[Frequently Asked Questions]]
+- Toybox
+    - [[Bag of Tricks]]
 - Guides
     - [[Gestalt Guide]]
     - [[Diagnosing Loading Problems]]
