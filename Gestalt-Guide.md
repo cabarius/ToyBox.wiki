@@ -8,7 +8,7 @@
   - [Gestalting Your Main Character (Knight Commander)](#gestalting-your-main-character-knight-commander)
   - [Gestalting Your Companions](#gestalting-your-companions)
     - [Gestalting A Companion Using Respec](#gestalting-a-companion-using-respec)
-    - [Gestalt Existing Companion](#gestalt-existing-companion)
+    - [Gestalt Existing Companion](#gestalt-a-companion-with-toybox-only)
   - [Gestalting an Animal Companion](#gestalting-an-animal-companion)
 
 # Guide To Multiple Classes Per Level Up (Gestalt Characters)
@@ -94,12 +94,15 @@ Like with your main character you can gestalt with respec or gestalt an existing
 
 ### Gestalting A Companion Using Respec
 
+_**As of Toybox version 1.5.4, gestalting companions with Respec mod is broken. This link will be removed once it's fixed, until then use the "Toybox Only" instructions**_
+
 **Warning** The game has a limitation on respecing companions where you are forced to take the first level in their pre-defined class. You can work around this limitation with [Barley's Respec Mod](https://github.com/BarleyFlour/RespecMod). This ensures that you don't get bonuses from the same level twice, as you might with the other method. 
 
 This is not a requirement for gestalting companions, but it is highly recommended
 
 <details>  <summary>Click to show</summary>
 
+_**As of Toybox version 1.5.4, gestalting companions with Respec mod is broken. This link will be removed once it's fixed, until then use the "Toybox Only" instructions**_
 1. Open your UMM (default keybind: `CTRL F10`), and go to the `Party` subtab, and next to your character, toggle `Multiple Classes On Level-Up`
 ![KC Multiclass Party Tab](https://user-images.githubusercontent.com/91767316/228375924-73b384d3-1fb0-4713-95cd-103df35b9817.png)
 2. Click on the Config section, next to the `Multiple Classes On Level-Up`, and then mark the checkbox of the additional class(es) you want to multiclass in
