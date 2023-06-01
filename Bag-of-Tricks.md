@@ -72,6 +72,20 @@ The first tab of Toybox, sections are in the order they appear in UMM
 <details open> <summary>Click here!</summary>
 
 ![BagOfTricks4](https://github.com/cabarius/ToyBox/assets/91767316/dc5a6541-fe21-4e54-818d-10779ac160f2)
+* `Dialog Results`
+  * Shows the results of each dialog option in the UI
+* `Dialog Alignment`
+  * Shows the required Alignment for dialog options in the UI
+* ` Random Encounters`
+  * Shows the outcome of the random encounters in the UI
+* `Events`
+  * Shows the results of the Events in the UI
+* `Decrees`
+  * Shows the results of the Decrees in the UI
+* `Relic Info`
+  * Shows the information of the Relics in the UI
+* `Preview Results`
+  * Allows you to preview the results of a dialog option, **_keybind-able_**
 
 </details>
 
@@ -79,6 +93,30 @@ The first tab of Toybox, sections are in the order they appear in UMM
 <details open> <summary>Click here!</summary>
 
 ![BagOfTricks5](https://github.com/cabarius/ToyBox/assets/91767316/a9600e80-efa3-49e6-b0d8-7db715a3f445)
+* `Love is Free`
+  * Removes the gender restrictions for romances
+* `Jealousy Begone!`
+  * Allows for multiple romances at the same time
+* `Friendship is Magic`
+  * Stops companions from being angry over your choices
+* `Disallow Companions Leaving Party`
+  * Forces companions to remain in the party, ONLY USE AS NEEDED
+* `Previously Chosen Dialog is Smaller`
+  * Shrinks the text of dialog that you have chosen prior
+* `Expand Dialog to Include Remote Companions`
+  * Allows companions to comment on events even if they aren't in your party
+    * `Include Former Companions`
+      * This will include people who have left the Crusade as well
+* `Expand Answers for Conditional Responses`
+  * Shows the dialog results for everything you qualify for (for example, if you gestalt Mythics, the base game would only show options for your first Mythic class)
+    * `Show Unavailable Responses`
+      * Shows the dialog results that you don't qualify for as  well
+* `Disable Dialog Restrictions (Alignment)`
+  * Disables the restrictions on dialog based on your alignment
+* `Disable Dialog Restrictions (Mythic Path)`
+  * Disables the restrictions on dialog based on your Mythic path
+* `Ignore Event Solution Restrictions`
+  * Disables the restrictions for Events
 
 </details>
 
@@ -86,6 +124,30 @@ The first tab of Toybox, sections are in the order they appear in UMM
 <details open> <summary>Click here!</summary>
 
 ![BagOfTricks6](https://github.com/cabarius/ToyBox/assets/91767316/025c6846-e428-40de-9455-c279d47016aa)
+* `Allow Achievements While Using Mods`
+  * Allows you to gain achievements while using mods
+* `Enhanced Map View`
+  * Makes mouse zoom work for the local map
+* `Click on Equip Slots to Filter Inventory`
+  * Allows you to click on Equipment slots while in the Inventory screen, and it'll filter the inventory to that equipment type
+* `Enhanced Load/Save`
+  * Adds a search bar to the Load/Save screen
+* `Object Highlight Toggle Mode`
+  * Allows you to toggle on/off Object Highlight, instead of press and holding
+* `Mark Interesting NPCs`
+  * Marks interesting NPCs on the map and changes the color of the map indicators
+* `Highlight Copyable Scrolls`
+  * Will highlight scrolls your character can copy to their spellbook in the Inventory
+* `Auto load Last Save on Launch`
+  * Will automatically load your last save on launch, can hold shift during launch to disable this behavior
+* `Make game continue to play music on lost focus`
+  * The game will continue to play audio even if you are alt-tabbed out
+* `Game Over Fix`
+  * Prevents Game Overs from a party wipe, referring Leroy Jenkins who famously caused a party wipe in WoW by charging in while everyone was unprepared
+* `Make Spell/Ability/Item Pop-Ups Wider`
+  * Makes the UI for spells/abilities/items bars to be wider
+
+* TODO
 
 </details>
 
