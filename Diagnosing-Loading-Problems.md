@@ -34,7 +34,7 @@ Steps to figure out why your game won't load to the main menu
 2. Check the versions of the mods you have installed. If they are for an older version of the game (or newer version for those on previous patches), they could easily stop your game from loading.
 3. Verify your game files. It helps sometimes
 4. Look at your game logs to see what mod is stopping you from loading your game
-    * Your logs are located in the following folder `%UserProfile%\AppData\LocalLow\Owlcat Games\WH 40000 RT\` and you are looking for `GameLogFull.txt` and `Player.log`  (Screenshots will be updated eventually)
+    * Your logs are located in the following folder `%UserProfile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\` and you are looking for `GameLogFull.txt` and `Player.log`  (Screenshots will be updated eventually)
 ![2023-03-28 16_36_52-Pathfinder Wrath Of The Righteous](https://user-images.githubusercontent.com/91767316/228361733-9c3ef93a-7859-49f8-a789-8022123e4316.png)
 ![2023-03-28 16_37_39-](https://user-images.githubusercontent.com/91767316/228361735-7b6cf4e8-0115-45e1-99c3-de3b41a9ba81.png)
 ![2023-03-28 16_40_28-Pathfinder Wrath Of The Righteous](https://user-images.githubusercontent.com/91767316/228361736-2b6fda4c-08f3-4f3c-baaf-1e5bbab3405c.png)
