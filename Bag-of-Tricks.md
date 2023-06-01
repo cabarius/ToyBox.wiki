@@ -9,11 +9,11 @@ The first tab of Toybox, sections are in the order they appear in UMM
 * `Rest Selected`
   * Fully heals the selected units as if they had rested, **_keybind-able_**
 * `Common Buffs`
-  * TODO
+  * Gives the following buffs, `Haste`, `Displacement`, `Bless`, and `Heroism` on the selected unit
 * `Empowered`
-  * TODO
+  * Gives a buff that grants the sekelted unit 120 bonus damage
 * `Buff Like a Goddess`
-  * TODO
+  * Gives a buff that makes the selected unit immunity to basically everything
 * `Remove Buffs`
   * Removes all buffs from the selected units, **_keybind-able_**
 * `Remove Deaths Door`
