@@ -1,3 +1,5 @@
+For Wrath of the Righteous only, for Warhammer see this page (not yet created)
+
 The first tab of Toybox, sections are in the order they appear in UMM
 
 ### Combat
