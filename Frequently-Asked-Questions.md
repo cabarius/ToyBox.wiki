@@ -42,7 +42,7 @@ You had the "[Why is my character level 0?](#why-is-my-character-level-0)" issue
 ### Where are these Log files I'm being asked for?
 <details> <summary>Click here</summary>
 
-Your logs are located in the game folder (path is provided below) and you are looking for `GameLogFull.txt` and `Player.log`
+Your logs are located in the game folder (path is provided below) and you are looking for `GameLogFull.txt` (Just `GameLog.txt for RT) and `Player.log`
 * Wrath: `%UserProfile%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath of the Righteous\`
 * Rogue Trader: `%UserProfile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\`
 ![2023-03-28 16_36_52-Pathfinder Wrath Of The Righteous](https://user-images.githubusercontent.com/91767316/228361733-9c3ef93a-7859-49f8-a789-8022123e4316.png)
