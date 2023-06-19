@@ -22,7 +22,7 @@ Gestalt is an enhancement to Pathfinder multiclassing where instead of taking di
 
 If you open up `Level Up` tab in Toybox and scroll to the bottom, you will see options to pick a class that you can level up along with your chosen class and the gestalt flag .
 
-<details> <summary>Click to show an example!</summary>
+<details open> <summary>Click to show/hide an example!</summary>
 Here in this example, the Druid class is selected. When you level up, and you choose a class besides Druid, you will gain a level in the chosen class and gain a level in Druid.
 
 ![image](https://user-images.githubusercontent.com/331144/228397053-472e69ef-7010-4a3f-b84e-8da722f6d96f.png)
@@ -31,14 +31,14 @@ Here in this example, the Druid class is selected. When you level up, and you ch
 
 ### Why does ToyBox separate out the Gestalt Flag and Multiclass Selection?
 Take a look at this example. Here, we have Lann in the `Party Editor`. You'll see that he is Level 11 and has 3 normal classes. Normally, this would make him level 33, but two of the classes are marked **gestalt**, which means those classes don't count as part of Lann's level. You can think of them as being folded into his primary class. 
-<details><summary>Click to show image!</summary>
+<details open><summary>Click to show/hide image!</summary>
 
 ![image](https://user-images.githubusercontent.com/331144/228399380-967a41dd-66b7-4445-8106-f9b6bf6e7584.png)
 
 </details>
 
 You can check **gestalt** for a class on any existing multiclass character, and it will fold that class into a gestalt multiclass that sits alongside your main progression. **NOTE**: checking **gestalt** will not automatically level up the gestalt class when you level up in your main progression. To do this click on the **Config** control marked here and select the class that you previously had marked gestalt
-<details> <summary>Click to show image!</summary>
+<details open><summary>Click to show/hide image!</summary>
 
 ![image](https://user-images.githubusercontent.com/331144/228398892-11289cdc-7f2c-434e-a5a7-648926d53d90.png)
 
@@ -48,7 +48,7 @@ You can check **gestalt** for a class on any existing multiclass character, and 
 
 You have two paths to making a gestalt main character
 #### 1 - Gestalt on Character Creation/Respec 
-<details><summary>Click to show</summary>
+<details open><summary>Click to show/hide!</summary>
 
 1. On the main menu, open your UMM (default keybind: `CTRL F10`), and go to the `Level Up` subtab, and scroll down to enable `Multiple Classes On Level-Up`
 ![Level Up Tab](https://user-images.githubusercontent.com/91767316/227396683-1609b279-5270-4ff9-893a-4ac9633ebd6f.png)
@@ -68,8 +68,8 @@ You have two paths to making a gestalt main character
 
 </details>
 
-#### 2 - Gestalt an Existing Character
-<details>  <summary>Click to show</summary>
+#### 2 - Gestalt an Existing Character using Toybox only
+<details open><summary>Click to show/hide!</summary>
 
 1. Open your UMM (default keybind: `CTRL F10`), and go to the `Party` subtab, and next to your character, toggle `Multiple Classes On Level-Up`
 ![KC Multiclass Party Tab](https://user-images.githubusercontent.com/91767316/228375924-73b384d3-1fb0-4713-95cd-103df35b9817.png)
@@ -100,7 +100,7 @@ _**As of Toybox version 1.5.4, gestalting companions with Respec mod is broken. 
 
 This is not a requirement for gestalting companions, but it is highly recommended
 
-<details>  <summary>Click to show</summary>
+<details open><summary>Click to show/hide!</summary>
 
 _**As of Toybox version 1.5.4, gestalting companions with Respec mod is broken. This link will be removed once it's fixed, until then use the "Toybox Only" instructions**_
 1. Open your UMM (default keybind: `CTRL F10`), and go to the `Party` subtab, and next to your character, toggle `Multiple Classes On Level-Up`
@@ -118,7 +118,9 @@ _**As of Toybox version 1.5.4, gestalting companions with Respec mod is broken. 
 </details>
 
 ### Gestalt a Companion with Toybox only
-<details>  <summary>Click to show</summary>
+<details open><summary>Click to show/hide!</summary>
+
+**_Workaround for Respec issue_**: Respec your companion to your desired primary class, and level up like normal until you hit that character's recruit level, then proceed with the directions below
 
 1. Open your UMM (default keybind: `CTRL F10`), and go to the Party subtab, and next to your character, toggle `Multiple Classes On Level-Up`
 ![KC Multiclass Party Tab](https://user-images.githubusercontent.com/91767316/228375924-73b384d3-1fb0-4713-95cd-103df35b9817.png)
@@ -138,7 +140,7 @@ _**As of Toybox version 1.5.4, gestalting companions with Respec mod is broken. 
 
 ## Gestalting an Animal Companion
 **_This is the only method for pets_**
-<details>  <summary>Click to show</summary>
+<details open><summary>Click to show</summary>
 
 1. Go through the animal companion creation page like normal for the first level.
 1. Open your UMM (default keybind: `CTRL F10`), and go to the `Party` subtab, and next to your animal companion, toggle `Multiple Classes On Level-Up`
