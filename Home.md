@@ -9,6 +9,7 @@ Below are links to pages for every tab in Toybox (*currently a work in progress)
 * [[Bag of Tricks]]
 
 ## Guides
+* [[How to Install Mods (WotR)]]
 * [[Gestalt Guide]]
 * [[Diagnosing Loading Problems]]
 * [[Known Etude Solutions]]
