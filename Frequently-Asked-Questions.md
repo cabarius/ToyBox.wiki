@@ -1,5 +1,5 @@
 # Table of contents
-<details open> <summary>Open/close</summary>
+<details open><summary>Click here to open/close section!</summary>
 
 - [Why is my character level 0?](#why-is-my-character-level-0)
 - [Why is <companion> considered the main character all of a sudden?](#why-is-companion-considered-the-main-character-all-of-a-sudden)
@@ -8,11 +8,12 @@
 - [How do I add a feat or ability to a character](#how-do-i-add-a-featability-to-a-character)
 - [How do I remove a feat or ability to a character?](#how-do-i-remove-a-featability-to-a-character)
 - [Something went wrong in the story, and I want to use Toybox to fix it](#something-went-wrong-in-the-story-and-i-want-to-use-toybox-to-fix-it)
+- [How to I change portraits with Toybox](#how-do-i-use-toybox-to-change-portraits)
 
 </details>
 
 ### Why is my character level 0? 
-<details open><summary>Click here</summary>
+<details open><summary>Click here to open/close section!</summary>
 
 You have all your character's classes marked as gestalt. To fix this, turn off the `Gestalt` flag for your primary class
 ![Party Tab Gestlat](https://user-images.githubusercontent.com/91767316/227404188-db0f2ff2-8431-4e8e-8c2b-e17a96031273.png)
@@ -22,7 +23,7 @@ You might need to proceed to the [next FAQ](#why-is-companion-considered-the-mai
 </details>
 
 ### Why is one of the companions considered the main character all of a sudden?
-<details open><summary>Click here</summary>
+<details open><summary>Click here to open/close section!</summary>
 
 You had the "[Why is my character level 0?](#why-is-my-character-level-0)" issue (see the FAQ above this one if you haven't already), and then leveled the character without fixing it. Follow the advice for that issue, and then click the "Fix Incorrect Main Character" button in the first tab, with both your Knight Commander and the affected companion in your party.
 
@@ -31,7 +32,7 @@ You had the "[Why is my character level 0?](#why-is-my-character-level-0)" issue
 </details>
 
 ### Can I teleport to the skeleton merchant with Toybox?
-<details open><summary>Click here</summary>
+<details open><summary>Click here to open/close section!</summary>
 
 1. Go to the `Search n Pick` tab
 2. Search for "Trader_Desert", "Trader_Karelia", or "Trader_Winder"
@@ -40,7 +41,7 @@ You had the "[Why is my character level 0?](#why-is-my-character-level-0)" issue
 </details>
 
 ### Where are these Log files I'm being asked for?
-<details open><summary>Click here</summary>
+<details open><summary>Click here to open/close section!</summary>
 
 Your logs are located in the game folder (path is provided below) and you are looking for `GameLogFull.txt` (Just `GameLog.txt` for RT) and `Player.log`
 * Wrath: `%UserProfile%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath of the Righteous\`
@@ -52,7 +53,7 @@ Your logs are located in the game folder (path is provided below) and you are lo
 </details>
 
 ### How do I add a feat/ability to a character?
-<details open><summary>Click here</summary>
+<details open><summary>Click here to open/close section!</summary>
 
 1. Go to the `Party` tab, and select the `Features` subtab for the character you want to add a feat/ability to
 ![Party Tab - Features](https://github.com/cabarius/ToyBox/assets/91767316/db4034af-997b-4817-8b39-795adc4b6da1)
@@ -64,7 +65,7 @@ Your logs are located in the game folder (path is provided below) and you are lo
 </details>
 
 ### How do I remove a feat/ability to a character?
-<details open><summary>Click here</summary>
+<details open><summary>Click here to open/close section!</summary>
 
 1. Go to the `Party` tab, and select the `Features` subtab for the character you want to remove a feat/ability from
 ![Party Tab - Features](https://github.com/cabarius/ToyBox/assets/91767316/db4034af-997b-4817-8b39-795adc4b6da1)
@@ -74,8 +75,23 @@ Your logs are located in the game folder (path is provided below) and you are lo
 </details>
 
 ### Something went wrong in the story, and I want to use Toybox to fix it
-<details open><summary>Click here</summary>
+<details open><summary>Click here to open/close section!</summary>
 
 Changing story events requires editing etudes/flags. We have a list of [Known Solutions here](https://github.com/cabarius/ToyBox/wiki/Known-Etude-Solutions), but if what you want done isn't listed, you will likely have to narrow things down and try things on your own. Changing things in the story is more of an art, and there's no way for us to know how to fix/change everything.
+
+</details>
+
+### How do I use Toybox to change portraits?
+<details open><summary>Click here to open/close section!</summary>
+
+1. If using custom portraits, put them in the portrait directory of your game
+2. (RT only) Have the `Apply Bug Fixes` option toggled on
+  * ![image](https://github.com/cabarius/ToyBox/assets/91767316/d8982716-015d-49b0-8c27-19ec294589ec)
+
+3. Go to the `Party` tab, select the character's `Stats` subtab, and enter the portrait ID of the new portrait. If you don't know it, click the arrow next to `List found Portraits`
+  * ![image](https://github.com/cabarius/ToyBox/assets/91767316/e42e7915-10f1-4474-8f4b-dd489b827f41)
+
+4. Click the `Change Portrait` button
+5. Save and reload your save so that all the images change correctly
 
 </details>
