@@ -8,6 +8,7 @@
 - [How do I add a feat or ability to a character](#how-do-i-add-a-featability-to-a-character)
 - [How do I remove a feat or ability to a character?](#how-do-i-remove-a-featability-to-a-character)
 - [Something went wrong in the story, and I want to use Toybox to fix it](#something-went-wrong-in-the-story-and-i-want-to-use-toybox-to-fix-it)
+- [I forgot to do something in the story, and I want to use Toybox to fix it](#i-forgot-to-do-something-in-the-story-and-i-want-to-use-toybox-to-fix-it)
 - [How to I change portraits with Toybox](#how-do-i-use-toybox-to-change-portraits)
 
 </details>
@@ -75,6 +76,9 @@ Your logs are located in the game folder (path is provided below) and you are lo
 </details>
 
 ### Something went wrong in the story, and I want to use Toybox to fix it
+See the following question 
+
+### I forgot to do something in the story, and I want to use Toybox to fix it
 <details open><summary>Click here to open/close section!</summary>
 
 CD's answer:
