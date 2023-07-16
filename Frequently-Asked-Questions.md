@@ -10,6 +10,7 @@
 - [Something went wrong in the story, and I want to use Toybox to fix it](#something-went-wrong-in-the-story-and-i-want-to-use-toybox-to-fix-it)
 - [I forgot to do something in the story, and I want to use Toybox to fix it](#i-forgot-to-do-something-in-the-story-and-i-want-to-use-toybox-to-fix-it)
 - [How to I change portraits with Toybox](#how-do-i-use-toybox-to-change-portraits)
+- [Updating Toybox from below 1.5.2](#updating-toybox-from-before-version-152)
 
 </details>
 
@@ -115,6 +116,7 @@ Every save (meaning the `.zks` archive) contains a history file which also track
 5. Save and reload your save so that all the images change correctly
 
 </details>
+
 ### Updating Toybox from before version 1.5.2
 <details open><summary>Click here to open/close section!</summary>
 
