@@ -115,3 +115,11 @@ Every save (meaning the `.zks` archive) contains a history file which also track
 5. Save and reload your save so that all the images change correctly
 
 </details>
+### Updating Toybox from before version 1.5.2
+<details open><summary>Click here to open/close section!</summary>
+
+Toybox changed it's name so it is technically 2 separate mods in UMM, so you updated correctly. Run the game once with both installed, so the settings transfer over, and then close the game and uninstall the one complaining about an update
+
+Bug Dragon on Discord if you need screenshots, because I haven't gotten around to doing them yet 
+
+</details>
