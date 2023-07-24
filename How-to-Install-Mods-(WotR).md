@@ -78,9 +78,11 @@
     * ![Modfinder-InstallButton](https://github.com/cabarius/ToyBox/assets/91767316/60827e2a-8282-4f90-ba68-f0ed042e6447)
 3b. Click the `Download` button next to the mods (Open the subsection for the entire process)
 <details><summary>Click Here for step 3b instructions!</summary>
+
   * Click the `Download` button
     * ![Modfinder-DownloadButton](https://github.com/cabarius/ToyBox/assets/91767316/7e12b493-3501-47cf-89fa-44dadd4ad895)
   * It will take you to the main page of the mod, download the file (see site instructions)
+
 <details><summary>Nexus</summary>
 
 ![Nexus-MainPage](https://github.com/cabarius/ToyBox/assets/91767316/b616dadf-67da-4d8d-8144-169610ca6d78)
