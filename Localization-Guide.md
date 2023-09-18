@@ -53,6 +53,8 @@ Localization is nice, but some things should not be localized for various reason
 
 **Though this does increase performance cost so be sure to only use this if absolutely necessary.**
 
+Edit: I later remembered that formatted strings exist...
+
 ## How to localize
 ### Modifying code
 Supporting localization is as simple as adding a .localize() invocation to the strings that need localization and adding key to the localized keys.
