@@ -106,3 +106,20 @@
 
 
 </details>
+
+## Installing Portrait Mods
+
+<details><summary>Windows</summary>
+
+Unzip the portrait zip file into your `%UserProfile%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath of the Righteous\Portraits` folder
+
+</details>
+
+
+<details><summary>Steam Deck</summary>
+
+From Vek on Discord, may not be the correct directory for everyone
+
+Place the files from your portrait mod zip into the `/home/deck/.steam/steam/steamapps/compatdata/1725540/pfx/drive_c/users/steamuser/AppData/LocalLow/Owlcat Games/ Pathfinder Wrath Of The Righteous/Portraits` folder
+
+</details>
