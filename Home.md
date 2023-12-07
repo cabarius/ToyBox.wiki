@@ -29,6 +29,8 @@ Below are links to pages for every tab in Toybox (*currently a work in progress)
 * Go to Settings tab on Unity Mod Manager to set your screen width to at least 1920 wide 
 
 ### Install & Setup (Rogue)
+**_Important: There is a Steam Workshop version and a Nexus version of Toybox, please only use one or the other, not both_**
+
 1. Download the ToyBox mod file and unzip
   * If the folder is not already named 0ToyBox0 please rename it to that
 2. Launch the game at least once. 
@@ -39,5 +41,6 @@ Below are links to pages for every tab in Toybox (*currently a work in progress)
 4. Copy `0ToyBox0` into the UnityModManagerFolder
 5. Launch Rogue Trader and you may need to hit ctrl+F10 to see the mod manager window
 6. Load a save or start a new game to get the most out of of the mod
-* Warning: This is an experimental preview of ToyBox for Rogue Trader Prelease. Save early and often.
 * Note: Not all features are functional at this time. The ToyBox team is working hard to get as much working as fast as possible
+
+[Reddit Version](https://old.reddit.com/r/RogueTraderCRPG/comments/18cxbyo/modding_in_rogue_trader/) of installation instructions from ADDB
