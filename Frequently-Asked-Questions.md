@@ -132,5 +132,7 @@ Or, will you consider adding that as feature?
 <details open><summary>Click here to open/close section!</summary>
 
 No
+![Untitled](https://github.com/cabarius/ToyBox/assets/91767316/645e01ed-610a-4b65-b92d-73af9be94b6b)
+
 
 </details>
