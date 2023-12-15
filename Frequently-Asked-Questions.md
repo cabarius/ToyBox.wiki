@@ -11,6 +11,7 @@
 - [I forgot to do something in the story, and I want to use Toybox to fix it](#i-forgot-to-do-something-in-the-story-and-i-want-to-use-toybox-to-fix-it)
 - [How to I change portraits with Toybox](#how-do-i-use-toybox-to-change-portraits)
 - [Updating Toybox from below 1.5.2](#updating-toybox-from-before-version-152)
+- [Does Toybox let you change appearances/models/something visual](#does-toybox-let-you-change-appearancesmodelssomething-visual)
 
 </details>
 
@@ -123,5 +124,13 @@ Every save (meaning the `.zks` archive) contains a history file which also track
 Toybox changed it's name so it is technically 2 separate mods in UMM, so you updated correctly. Run the game once with both installed, so the settings transfer over, and then close the game and uninstall the one complaining about an update
 
 Bug Dragon on Discord if you need screenshots, because I haven't gotten around to doing them yet 
+
+</details>
+
+### Does Toybox let you change appearances/models/something visual
+Or, will you consider adding that as feature?
+<details open><summary>Click here to open/close section!</summary>
+
+No
 
 </details>
