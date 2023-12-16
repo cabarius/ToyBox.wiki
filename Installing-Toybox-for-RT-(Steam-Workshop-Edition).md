@@ -8,6 +8,8 @@ Subscribe to Toybox on [Steam Workshop](https://steamcommunity.com/sharedfiles/f
 
 </details>
 
+Next, pick one (and **only** one) of the following installation methods
+
 ### Step 2a
 Using the official Steam Workshop Installer tool
 <details><summary>Click here to show/hide section!</summary>
