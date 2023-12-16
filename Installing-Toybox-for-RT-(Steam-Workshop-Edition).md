@@ -44,6 +44,7 @@ Double click the downloaded zip file to open it (I'm using 7zip in this screensh
 
 Step 3:
 Navigate to your `%UserProfile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\` folder (copy this folder path)
+If there is no `UnityModManager` folder, [click this](#i-dont-have-a-unitymodmanager-folder) to see the instructions for fixing that
 ![Go to folder](https://github.com/cabarius/ToyBox/assets/91767316/1932d1ca-110d-4771-8886-e473a1e753cd)
 
 Step 4:
@@ -70,13 +71,15 @@ Open your game installation
 
 Step 2:
 Navigate to the folder that contains the downloaded mod (Green arrows mean double click, purple arrows are showing the next folder)
+![ToWorkshopZip](https://github.com/cabarius/ToyBox/assets/91767316/aa88f3e8-4eb8-44c2-8b41-fcb13bdabce9)
 
 Step 3:
 Double click the downloaded zip file to open it (I'm using 7zip in this screenshot)
-![OpenZip](https://github.com/cabarius/ToyBox/assets/91767316/b1ad99d0-069d-4d4e-a32f-8fc8caa7baed)
+![OpenToyboxZip](https://github.com/cabarius/ToyBox/assets/91767316/0e4b9e25-32c5-43c3-bbf0-e20bcd0fa82b)
 
 Step 4:
 Navigate to your `%UserProfile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\` folder (copy this folder path)
+If there is no `UnityModManager` folder, [click this](#i-dont-have-a-unitymodmanager-folder) to see the instructions for fixing that
 ![Go to folder](https://github.com/cabarius/ToyBox/assets/91767316/1932d1ca-110d-4771-8886-e473a1e753cd)
 
 Step 5:
@@ -85,9 +88,39 @@ Create a new folder here, called `0ToyBox0`
 
 Step 6:
 Drag the files from the opened zip (from step 2) into the new `0Toybox0` folder
-![DragZipContents](https://github.com/cabarius/ToyBox/assets/91767316/d2ffa113-8f90-416e-9744-b410623fe61d)
+![DragToyboxZipContents](https://github.com/cabarius/ToyBox/assets/91767316/eecc561e-a53f-43dc-b04a-ef228a6a0dcc)
 
 Step 7:
 Boot up the game, and Toybox should be installed! **Note, you will need to do this every time you want to update Toybox**
+
+</details>
+
+### I don't have a UnityModManager folder
+<details><summary>Click here to show/hide section!</summary>
+
+You can manually install the UMM folder with these steps
+
+Step 1:
+Open your game installation
+![2023-12-16 08_59_17-Steam](https://github.com/cabarius/ToyBox/assets/91767316/5e537b0c-30b5-4c9f-ad30-2c489f217c43)
+
+Step 2:
+Navigate to `Steam\steamapps\common\Warhammer 40,000 Rogue Trader\WH40KRT_Data\StreamingAssets\`
+![ToUMMZip](https://github.com/cabarius/ToyBox/assets/91767316/ae56cd86-545a-425b-9765-91a77b1dcb6f)
+
+Step 3: 
+Open `OwlcatUnityModManager.zip`
+![OpenUMMZip](https://github.com/cabarius/ToyBox/assets/91767316/8a0f27b7-3b98-4f73-a17a-4300885b0a64)
+
+Step 4:
+Navigate to your `%UserProfile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\` folder (copy this folder path)
+![Go to folder](https://github.com/cabarius/ToyBox/assets/91767316/1932d1ca-110d-4771-8886-e473a1e753cd)
+
+Step 5:
+Drag the files from the opened `OwlcatUnityModManager.zip` and drag the contents into the folder
+![DragUMMZipContents](https://github.com/cabarius/ToyBox/assets/91767316/1e585d7f-97b5-4533-a30c-2e1a56b13999)
+
+Step 6:
+Continue on with the other instructions
 
 </details>
