@@ -8,9 +8,12 @@ Subscribe to Toybox on [Steam Workshop](https://steamcommunity.com/sharedfiles/f
 
 </details>
 
-Next, pick one (and **only** one) of the following installation methods
+Next, pick one (and **only** one) of the following installation methods.  
+Pick 2a for the easiest, official method.  
+Pick 2b for a more complicated method that might offer auto-updates.  
+Pick 2c for a slightly complicated method.
 
-### Step 2a
+### Step 2a (probably broken currently)
 Using the official Steam Workshop Installer tool
 <details><summary>Click here to show/hide section!</summary>
 
