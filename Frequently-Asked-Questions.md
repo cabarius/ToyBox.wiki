@@ -84,7 +84,7 @@ See the following question
 <details open><summary>Click here to open/close section!</summary>
 
 CD's answer:
- * Changing story events requires editing etudes/flags. We have a list of [Known Solutions here](https://github.com/cabarius/ToyBox/wiki/Known-Etude-Solutions), but if what you want done isn't listed, you will likely have to narrow things down and try things on your own. Changing things in the story is more of an art, and there's no way for us to know how to fix/change everything.
+ * Changing story events requires editing etudes/flags. We have a list of [Known Solutions here](https://github.com/cabarius/ToyBox/wiki/Known-Etude-Solutions-(Wotr)), but if what you want done isn't listed, you will likely have to narrow things down and try things on your own. Changing things in the story is more of an art, and there's no way for us to know how to fix/change everything.
 
 ADDB's answer:
 
