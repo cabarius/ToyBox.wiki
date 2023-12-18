@@ -8,7 +8,7 @@ Toybox!
     - [[How to Install Mods (WotR)]]
     - [[Gestalt Guide]]
     - [[Diagnosing Loading Problems]]
-    - [[Known Etude Solutions]]
+    - [[Known Etude Solutions (WotR)]]
 - For Toybox Devs
     - [[Dialog Test Locations]]
     - [[Localization Guide]]
