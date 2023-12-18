@@ -12,7 +12,7 @@ Below are links to pages for every tab in Toybox (*currently a work in progress)
 * [[How to Install Mods (WotR)]]
 * [[Gestalt Guide]]
 * [[Diagnosing Loading Problems]]
-* [[Known Etude Solutions]]
+* [[Known Etude Solutions (WotR)]]
 
 ## For Toybox Devs
 * [[Dialog Test Locations]]
