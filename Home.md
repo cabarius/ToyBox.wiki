@@ -13,6 +13,7 @@ Below are links to pages for every tab in Toybox (*currently a work in progress)
 * [[Gestalt Guide]]
 * [[Diagnosing Loading Problems]]
 * [[Known Etude Solutions (WotR)]]
+* [[Known Etude Solutions (Rogue Trader)]]
 
 ## For Toybox Devs
 * [[Dialog Test Locations]]
