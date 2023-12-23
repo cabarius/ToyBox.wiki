@@ -3,12 +3,7 @@ Table of Contents
 - [How do I find etudes](#how-do-i-find-and-change-etudes)
 - [What do I do about something that isn't listed here](#what-else-to-do)
 - [Current List of Known Etude Solutions](#current-list-of-known-solutions-will-contain-spoilers)
-  - [Ember Wayward Quest Start](#ember-wayward-quest-act-3)
-  - [Secret/True Ending](#secret-ending-seriously-spoilers)
-  - [Having both Wenduag and Lann in your Party](#having-both-wenduaglann-in-your-party-wip-just-notes-from-onmi-in-discord)
-  - [Save Ramian but didn't show Hulrun the Angelic Light (Act 1)](#save-ramian-but-didnt-show-hulrun-the-angelic-light-act-1)
-  - [Reset Any Companion Romance](#reset-any-companion-romance)
-  - [Recruit Ciar on the Lich mythic path](#recruit-ciar-on-the-lich-mythic-path)
+  - [Aeldari In Distress Quest Start](#start-aeldari-in-distress-quest)
 
 # What are etudes? 
 Etudes are quests/quest status/conversation/flags for Wrath of the Righteous. Basically, they signify to the game that you have/have no done something, so the game can act on that. For example, there are etudes associated with if you have picked Lann or Wenduag in the beginning of the game, and depending on what you picked, the game can prepare the correct dialog for Sull. 
