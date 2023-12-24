@@ -53,3 +53,48 @@ In case you didn't receive the quest correctly
 [Credits to TaKo on the discord](https://discord.com/channels/645948717400064030/815735034514112512/1188161389051781332)
 
 </details>
+
+### Jae's Act 4 Quest Rat Hunting
+<details> <summary>Click here! </summary>
+
+Problem 1: Quest Won't Start!
+
+    * Put your character into the voidship bridge OR your quarters (THE SCENE WILL NOT PLAY OTHERWISE!)
+    * Open Toybox "Etudes"
+    * In Search, type "JaeQ2"
+    * Scroll down to "JaeQ2_KTC" (it should be under Companions > JaeCompanion > Jae_KTC)
+    * Click on the '6 elements' text to drop down a list of thingamabobs
+    * Click ["Play scene KTC_Private_OnePersonParam"](https://i.imgur.com/za7gUeE.png)
+
+Hopefully, this should start the quest. If not, go to Problem 2.
+
+Problem 2: I got Jae's dialogue in my quarters, but the Rat Hunting Quest hasn't triggered!
+
+    * Open Toybox "Search 'n Pick"
+    * On the left list, scroll down and select "Quests"
+    * Type "JaeQ2" into the search box (search box is the long one underneath your character names)
+    * Find "JaeQ2_quest" and hit the "Start" button next to it"
+    * NOW go back to the Problem 1 steps and click "Play scene KTC_Private_OnePersonParam" again.
+
+This should force-start the quest AND add the objectives from the scene.
+
+Problem 3: Quest never progresses past "Accompany Jae to Footfall"!
+
+    * Try to do this normally by going to the Atrium section of Footfall with Jae in your party and walk in front a little bit (till about just before the steps down from the Atrium entrance). Hopefully, this works for you.
+    * If you can't access Atrium for any reason, you can try going to Toybox "Search 'n Pick" --> Area Entry --> Search "Atrium" --> Teleport to "FootfallAtrium_Ch04Chorda"
+    * If you have anymore problems here, god have mercy on your soul because it was 'fine on my end'. You can try the Problem 4 steps to see if it'll 'quickstart' your quest up to speed.
+
+Now you should get the next part of the Quest to enter the Sewers.
+
+Problem 4: OK, I got the "Go down into the sewers"... but sewer entrance won't pop up! (Very common once you've already done Chorda's quest in Footfall)
+
+    * Open Toybox "Search 'n Pick"
+    * On the left list, scroll down and select "Area Entry"
+    * Type "Sewer" into the search box
+    * Find "FootfallSewersCh04_FootfallSewersCh04_Enter" <- BE CAREFUL! A lot of events are very similar to this one. [Find the exact wording.](https://i.imgur.com/KuFRUji.png)
+
+Jae's dialogue will play and you can now do the quest
+
+[Credits to antelopunny on Reddit](https://old.reddit.com/r/RogueTraderCRPG/comments/18plflm/fixing_jaes_act_4_quest_with_toybox_guide_as_of/)
+
+</details>
