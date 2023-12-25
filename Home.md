@@ -37,6 +37,7 @@ Below are links to pages for every tab in Toybox (*currently a work in progress)
 2. Launch the game at least once. 
   * **Please note that the game comes with its own built in Unity Mod Manager so you do not need to install another one.**
 3. Navigate to `%UserProfile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\`
+(`~/Library/Application Support/Owlcat Games/Warhammer 40K Rogue Trader` on mac)
   * ![2023-06-14 10_45_39-UnityModManager](https://github.com/cabarius/ToyBox/assets/91767316/27c87a10-fd1e-4f85-8ae7-c8b0f67da8f5)
 
 4. Copy `0ToyBox0` into the UnityModManagerFolder
