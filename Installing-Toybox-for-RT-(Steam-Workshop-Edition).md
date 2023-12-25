@@ -49,6 +49,7 @@ Double click the downloaded zip file to open it (I'm using 7zip in this screensh
 
 Step 3:
 Navigate to your `%UserProfile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\` folder (copy this folder path)
+(`~/Library/Application Support/Owlcat Games/Warhammer 40K Rogue Trader` for Mac)
 If there is no `UnityModManager` folder, [click this](#i-dont-have-a-unitymodmanager-folder) to see the instructions for fixing that
 <a href="https://imgur.com/j5iDwt1"><img src="https://i.imgur.com/j5iDwt1.png" title="source: imgur.com" /></a>
 
@@ -84,6 +85,7 @@ Double click the downloaded zip file to open it (I'm using 7zip in this screensh
 
 Step 4:
 Navigate to your `%UserProfile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\` folder (copy this folder path)
+(`~/Library/Application Support/Owlcat Games/Warhammer 40K Rogue Trader` for Mac)
 If there is no `UnityModManager` folder, [click this](#i-dont-have-a-unitymodmanager-folder) to see the instructions for fixing that
 <a href="https://imgur.com/j5iDwt1"><img src="https://i.imgur.com/j5iDwt1.png" title="source: imgur.com" /></a>
 
