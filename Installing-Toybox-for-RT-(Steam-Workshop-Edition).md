@@ -30,7 +30,7 @@ Checkmark the box next to Toybox in the program
 <a href="https://imgur.com/6pehDBV"><img src="https://i.imgur.com/6pehDBV.png" title="source: imgur.com" /></a>
 
 Step 4: 
-Boot up the game, and Toybox should be installed! **Note, you will need to do this every time you want to update Toybox**
+Boot up the game, and Toybox should be installed! Open the UMM (and thus Toybox menu) with `Ctrl` + `F10` **Note, you will need to do this every time you want to update Toybox**
 
 </details>
 
@@ -62,7 +62,7 @@ Drag the files from the opened zip (from step 2) into the new `SteamWorkshopMana
 <a href="https://imgur.com/cSkxw6B"><img src="https://i.imgur.com/cSkxw6B.png" title="source: imgur.com" /></a>
 
 Step 6:
-Boot up the game, and SteamWorkshopManager & Toybox should be installed!
+Boot up the game, and SteamWorkshopManager & Toybox should be installed! Open the UMM (and thus Toybox menu) with `Ctrl` + `F10`
 
 </details>
 
@@ -98,7 +98,7 @@ Drag the files from the opened zip (from step 2) into the new `0Toybox0` folder
 <a href="https://imgur.com/1jleiWO"><img src="https://i.imgur.com/1jleiWO.png" title="source: imgur.com" /></a>
 
 Step 7:
-Boot up the game, and Toybox should be installed! **Note, you will need to do this every time you want to update Toybox**
+Boot up the game, and Toybox should be installed!  Open the UMM (and thus Toybox menu) with `Ctrl` + `F10` **Note, you will need to do this every time you want to update Toybox**
 
 </details>
 
