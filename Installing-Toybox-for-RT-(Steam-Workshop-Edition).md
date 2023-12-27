@@ -13,7 +13,7 @@ Pick 2a for the easiest, official method.
 Pick 2b for a more complicated method that might offer auto-updates.  
 Pick 2c for a slightly complicated method.
 
-### Step 2a (probably broken currently)
+### Step 2a (THIS IS **_CURRENTLY_** BROKEN, for those in the Steam comments who don't understand what "broken" means, please Google "What does broken mean, and why should I stop saying that step 2a doesn't work when it says it's broken in the guide?"
 Using the official Steam Workshop Installer tool
 <details><summary>Click here to show/hide section!</summary>
 
