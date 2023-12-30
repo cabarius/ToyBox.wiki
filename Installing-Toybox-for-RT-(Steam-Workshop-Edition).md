@@ -1,4 +1,4 @@
-### Step 1
+## Step 1
 
 Subscribe to Toybox on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3107755014)
 
@@ -13,7 +13,7 @@ Pick 2a for the easiest, official method.
 Pick 2b for a more complicated method that might offer auto-updates.  
 Pick 2c for a slightly complicated method.
 
-## Step 2a (THIS IS **_CURRENTLY_** BROKEN, for those in the Steam comments who don't understand what "broken" means, please Google "What does broken mean, and why should I stop saying that step 2a doesn't work when it says it's broken in the guide?"
+### Step 2a (THIS IS **_CURRENTLY_** BROKEN, for those in the Steam comments who don't understand what "broken" means, please Google "What does broken mean, and why should I stop saying that step 2a doesn't work when it says it's broken in the guide?"
 Using the official Steam Workshop Installer tool
 <details><summary>Click here to show/hide section!</summary>
 
@@ -35,7 +35,7 @@ Boot up the game, and Toybox should be installed! Open the UMM (and thus Toybox 
 </details>
 
 
-## Step 2b
+### Step 2b
 Manually installing the mod
 <details><summary>Click here to show/hide section!</summary>
 
@@ -70,7 +70,7 @@ Boot up the game, and Toybox should be installed!  Open the UMM (and thus Toybox
 
 </details>
 
-## Step 2c
+### Step 2c
 Using the UMM mod that can manage Workshop mods for you
 <details><summary>Click here to show/hide section!</summary>
 
@@ -101,10 +101,10 @@ Boot up the game, and SteamWorkshopManager & Toybox should be installed! Open th
 
 </details>
 
-### Step 3
+## Step 3
 Open UnityModManager ingame by pressing CTRL+F10 (not Shift+F10, that's another Mod Manager). You should now see ToyBox. You can access its functionality by pressing the button with the three sliders on top of each other (right next to the www button).
 
-### I don't have a UnityModManager folder
+## I don't have a UnityModManager folder
 <details><summary>Click here to show/hide section!</summary>
 
 You can manually install the UMM folder with these steps
