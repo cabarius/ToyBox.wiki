@@ -13,7 +13,7 @@ Pick 2a for the easiest, official method.
 Pick 2b for a more complicated method that might offer auto-updates.  
 Pick 2c for a slightly complicated method.
 
-### Step 2a (THIS IS **_CURRENTLY_** BROKEN, for those in the Steam comments who don't understand what "broken" means, please Google "What does broken mean, and why should I stop saying that step 2a doesn't work when it says it's broken in the guide?"
+## Step 2a (THIS IS **_CURRENTLY_** BROKEN, for those in the Steam comments who don't understand what "broken" means, please Google "What does broken mean, and why should I stop saying that step 2a doesn't work when it says it's broken in the guide?"
 Using the official Steam Workshop Installer tool
 <details><summary>Click here to show/hide section!</summary>
 
@@ -35,7 +35,7 @@ Boot up the game, and Toybox should be installed! Open the UMM (and thus Toybox 
 </details>
 
 
-### Step 2b
+## Step 2b
 Manually installing the mod
 <details><summary>Click here to show/hide section!</summary>
 
@@ -70,6 +70,40 @@ Boot up the game, and Toybox should be installed!  Open the UMM (and thus Toybox
 
 </details>
 
+## Step 2c
+Using the UMM mod that can manage Workshop mods for you
+<details><summary>Click here to show/hide section!</summary>
+
+Step 1:
+Download [the mod from the Github](https://github.com/xADDBx/SteamWorkshopManager/releases)
+<a href="https://imgur.com/tVYYX2E"><img src="https://i.imgur.com/tVYYX2E.png" title="source: imgur.com" /></a>
+
+Step 2:
+Double click the downloaded zip file to open it (I'm using 7zip in this screenshot)
+<a href="https://imgur.com/CjMKQZM"><img src="https://i.imgur.com/CjMKQZM.png" title="source: imgur.com" /></a>
+
+Step 3:
+Navigate to your `%UserProfile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\` folder (copy this folder path)
+(`~/Library/Application Support/Owlcat Games/Warhammer 40K Rogue Trader` for Mac)
+If there is no `UnityModManager` folder, [click this](#i-dont-have-a-unitymodmanager-folder) to see the instructions for fixing that
+<a href="https://imgur.com/j5iDwt1"><img src="https://i.imgur.com/j5iDwt1.png" title="source: imgur.com" /></a>
+
+Step 4:
+Create a new folder here, called `SteamWorkshopManager`
+<a href="https://imgur.com/AX87q1d"><img src="https://i.imgur.com/AX87q1d.png" title="source: imgur.com" /></a>
+
+Step 5:
+Drag the files from the opened zip (from step 2) into the new `SteamWorkshopManager` folder
+<a href="https://imgur.com/cSkxw6B"><img src="https://i.imgur.com/cSkxw6B.png" title="source: imgur.com" /></a>
+
+Step 6:
+Boot up the game, and SteamWorkshopManager & Toybox should be installed! Open the UMM (and thus Toybox menu) with `Ctrl` + `F10`
+
+</details>
+
+### Step 3
+Open UnityModManager ingame by pressing CTRL+F10 (not Shift+F10, that's another Mod Manager). You should now see ToyBox. You can access its functionality by pressing the button with the three sliders on top of each other (right next to the www button).
+
 ### I don't have a UnityModManager folder
 <details><summary>Click here to show/hide section!</summary>
 
@@ -98,37 +132,5 @@ Drag the files from the opened `OwlcatUnityModManager.zip` and drag the contents
 
 Step 6:
 Continue on with the other instructions
-
-</details>
-
-
-### Step 2c
-Using the UMM mod that can manage Workshop mods for you
-<details><summary>Click here to show/hide section!</summary>
-
-Step 1:
-Download [the mod from the Github](https://github.com/xADDBx/SteamWorkshopManager/releases)
-<a href="https://imgur.com/tVYYX2E"><img src="https://i.imgur.com/tVYYX2E.png" title="source: imgur.com" /></a>
-
-Step 2:
-Double click the downloaded zip file to open it (I'm using 7zip in this screenshot)
-<a href="https://imgur.com/CjMKQZM"><img src="https://i.imgur.com/CjMKQZM.png" title="source: imgur.com" /></a>
-
-Step 3:
-Navigate to your `%UserProfile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager\` folder (copy this folder path)
-(`~/Library/Application Support/Owlcat Games/Warhammer 40K Rogue Trader` for Mac)
-If there is no `UnityModManager` folder, [click this](#i-dont-have-a-unitymodmanager-folder) to see the instructions for fixing that
-<a href="https://imgur.com/j5iDwt1"><img src="https://i.imgur.com/j5iDwt1.png" title="source: imgur.com" /></a>
-
-Step 4:
-Create a new folder here, called `SteamWorkshopManager`
-<a href="https://imgur.com/AX87q1d"><img src="https://i.imgur.com/AX87q1d.png" title="source: imgur.com" /></a>
-
-Step 5:
-Drag the files from the opened zip (from step 2) into the new `SteamWorkshopManager` folder
-<a href="https://imgur.com/cSkxw6B"><img src="https://i.imgur.com/cSkxw6B.png" title="source: imgur.com" /></a>
-
-Step 6:
-Boot up the game, and SteamWorkshopManager & Toybox should be installed! Open the UMM (and thus Toybox menu) with `Ctrl` + `F10`
 
 </details>
