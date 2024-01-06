@@ -46,9 +46,9 @@ You had the "[Why is my character level 0?](#why-is-my-character-level-0)" issue
 ### Where are these Log files I'm being asked for?
 <details open><summary>Click here to open/close section!</summary>
 
-Your logs are located in the game folder (path is provided below) and you are looking for (Wrath of the Righteous) `GameLogFull.txt` and `Player.log`, or for (Rogue Trader) `GameLog.txt` 
-* Wrath: `%UserProfile%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath of the Righteous\`
-* Rogue Trader: `%UserProfile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\`
+Your logs are located in the game folder (path is provided below) and you are looking for (Wrath of the Righteous) `GameLogFull.txt` and `Player.log`, or for (Rogue Trader) `GameLogFull.txt` 
+* Wrath: `%UserProfile%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath of the Righteous\` (Mac users, in `~/Library/Logs/Owlcat Games/Pathfinder Wrath Of The Righteous/`)
+* Rogue Trader: `%UserProfile%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\` (Mac users, in `~/Library/Logs/Owlcat Games/Warhammer 40000 Rogue Trader/`)
 ![2023-03-28 16_36_52-Pathfinder Wrath Of The Righteous](https://user-images.githubusercontent.com/91767316/228361733-9c3ef93a-7859-49f8-a789-8022123e4316.png)
 ![2023-03-28 16_37_39-](https://user-images.githubusercontent.com/91767316/228361735-7b6cf4e8-0115-45e1-99c3-de3b41a9ba81.png)
 ![2023-03-28 16_40_28-Pathfinder Wrath Of The Righteous](https://user-images.githubusercontent.com/91767316/228361736-2b6fda4c-08f3-4f3c-baaf-1e5bbab3405c.png)
