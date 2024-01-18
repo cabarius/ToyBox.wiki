@@ -12,6 +12,9 @@
 - [How to I change portraits with Toybox](#how-do-i-use-toybox-to-change-portraits)
 - [Updating Toybox from below 1.5.2](#updating-toybox-from-before-version-152)
 - [Does Toybox let you change appearances/models/something visual](#does-toybox-let-you-change-appearancesmodelssomething-visual)
+- [How do I advance my origin to rank 2? (RT)](#how-do-i-advance-my-origin-to-rank-2-rt)
+- [Can Toybox remove the party size limit?](#can-toybox-remove-the-party-size-limit)
+- [How do I add items to my inventory](#how-do-i-add-items-to-my-inventory)
 
 </details>
 
@@ -134,5 +137,27 @@ Or, will you consider adding that as feature?
 No
 ![Untitled](https://github.com/cabarius/ToyBox/assets/91767316/645e01ed-610a-4b65-b92d-73af9be94b6b)
 
+</details>
+
+### How do I advance my origin to rank 2? (RT)
+<details open><summary>Click here to open/close section!</summary>
+
+You don't, use the `Party` tab -> `Stats` subsection to make changes to your stats
+![Untitled](https://github.com/cabarius/ToyBox/assets/91767316/645e01ed-610a-4b65-b92d-73af9be94b6b)
+
+</details>
+
+### Can Toybox remove the party size limit?
+<details open><summary>Click here to open/close section!</summary>
+
+While there is no option to remove the limit, you can surpass the limit by going to the `Party` tab -> `Remote` subtab, and clicking the `Add` button next to the companions you want to add past the limit.
+
+</details>
+
+### How do I add items to my inventory?
+<details open><summary>Click here to open/close section!</summary>
+
+Go to the `Search n Pick` tab, wait for blueprints to load, type in the name of the item in the middle search bar, and then click the `Add` button next to it. 
+<images to be added when I have time> 
 
 </details>
