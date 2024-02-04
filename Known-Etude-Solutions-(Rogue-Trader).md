@@ -98,3 +98,13 @@ Jae's dialogue will play and you can now do the quest
 [Credits to antelopunny on Reddit](https://old.reddit.com/r/RogueTraderCRPG/comments/18plflm/fixing_jaes_act_4_quest_with_toybox_guide_as_of/)
 
 </details>
+
+### Yrliet Romance, Act 2
+<details> <summary>Click here! </summary>
+https://old.reddit.com/r/RogueTraderCRPG/comments/1airhah/yrliet_romance_act_2_toybox_flags_etudes/
+
+Will eventually remember to copy/paste into wiki - CD
+
+Credits to user hardcoded_to_win [on Reddit](https://old.reddit.com/r/RogueTraderCRPG/comments/1airhah/yrliet_romance_act_2_toybox_flags_etudes/)
+
+</details>
