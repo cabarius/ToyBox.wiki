@@ -4,9 +4,11 @@ Table of Contents
 - [What do I do about something that isn't listed here](#what-else-to-do)
 - [Current List of Known Etude Solutions](#current-list-of-known-solutions-will-contain-spoilers)
   - [Aeldari In Distress Quest Start](#start-aeldari-in-distress-quest)
+  - [Jae's Act 4 Quest - Rat Hunting](jaes-act-4-quest-rat-hunting)
+  - [Yrliet Romance, Act 2](#yrliet-romance-act-2)
 
 # What are etudes? 
-Etudes are quests/quest status/conversation/flags for Wrath of the Righteous. Basically, they signify to the game that you have/have no done something, so the game can act on that. For example, there are etudes associated with if you have picked Lann or Wenduag in the beginning of the game, and depending on what you picked, the game can prepare the correct dialog for Sull. 
+Etudes are quests/quest status/conversation/flags. Basically, they signify to the game that you have/have no done something, so the game can act on that. For example, there are etudes associated with if you have picked Lann or Wenduag in the beginning of the game, and depending on what you picked, the game can prepare the correct dialog for Sull. 
 
 # How do I find and change etudes?
 There are 2 ways to search for etudes. One way is in the `Search n Pick` tab of Toybox
@@ -33,8 +35,6 @@ The other way is in the `Etude Viewer` tab of Toybox. This groups etudes and fla
 # What do I do if something isn't listed here? <a name ="what-else-to-do"></a>
 
 You can use `Search n Pick` and filter by Flags or Etudes, the `Quest Editor` > Important NPCs In Local Area, and the `Etude Editor` to identify flags related to the NPC or quest that you are trying to fix.
-
-Here is a [useful thread about companion flags](https://www.reddit.com/r/Pathfinder_Kingmaker/comments/qof5ei/major_spoilers_a_breakdown_of_the_behind_the/) which should help you fix their states.
 
 Please contribute any solutions you find to this page.
 Thanks
