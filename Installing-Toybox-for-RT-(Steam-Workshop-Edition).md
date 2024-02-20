@@ -75,6 +75,7 @@ Drag the files from the opened zip (from step 2) into the new `0Toybox0` folder
 Step 7:
 Boot up the game, and Toybox should be installed!  Open the UMM (and thus Toybox menu) with `Ctrl` + `F10` **Note, you will need to do this every time you want to update Toybox**
 
+</details>
 ## Step 3
 Open UnityModManager ingame by pressing CTRL+F10 (not Shift+F10, that's another Mod Manager). You should now see ToyBox. You can access its functionality by pressing the button with the three sliders on top of each other (right next to the www button).
 
