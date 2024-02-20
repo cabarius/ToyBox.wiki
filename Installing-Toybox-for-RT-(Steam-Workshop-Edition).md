@@ -16,7 +16,7 @@ Pick 2a for the easiest, official method (broken).
 Pick 2b for a slightly complicated method.  
 
 ~~Pick 2c for a more complicated method that might offer auto-updates.~~  
-This method won't be supported any longer. For another method with Auto-Updates (with simple setup on Windows) take a look at https://steamcommunity.com/workshop/discussions/18446744073709551615/4206994023679864569/?appid=2186680  
+This method won't be supported any longer. For another method with Auto-Updates (with simple setup on Windows) take a look at [this Steam Post](https://steamcommunity.com/workshop/discussions/18446744073709551615/4206994023679864569/?appid=2186680)  
 
 Pick Modfinder step if you are completely unable to get any of the other steps to work
 
