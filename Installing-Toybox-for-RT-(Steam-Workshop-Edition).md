@@ -9,10 +9,14 @@ Subscribe to Toybox on [Steam Workshop](https://steamcommunity.com/sharedfiles/f
 </details>
 
 ## Step 2
-Pick one (and **only** one) of the following installation methods.  
+Pick one (and **only** one) of the following installation methods.
+
 Pick 2a for the easiest, official method (broken).  
+
 Pick 2b for a slightly complicated method.  
+
 ~~Pick 2c for a more complicated method that might offer auto-updates.~~ This won't be supported any longer. For another method with Auto-Updates take a look at https://steamcommunity.com/workshop/discussions/18446744073709551615/4206994023679864569/?appid=2186680  
+
 Pick Modfinder step if you are completely unable to get any of the other steps to work
 
 ### Step 2a (THIS IS **_CURRENTLY_** BROKEN, for those in the Steam comments who don't understand what "broken" means, please Google "What does broken mean, and why should I stop saying that step 2a doesn't work when it says it's broken in the guide?")
