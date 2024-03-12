@@ -1,3 +1,13 @@
+# Table of Contents
+
+- [Step 1 - Subscribing to the mod](#step-1)
+- [Step 2](#step-2)
+  - [Step 2a - Official Owlcat Installer (BROKEN RIGHT NOW)](#step-2a-this-is-currently-broken-for-those-in-the-steam-comments-who-dont-understand-what-broken-means-please-google-what-does-broken-mean-and-why-should-i-stop-saying-that-step-2a-doesnt-work-when-it-says-its-broken-in-the-guide)
+  - [Step 2b - Manually Installation](#step-2b)
+  - [Step 2c - Experimental Workshop Integration](#step-2c)
+  - [Step 2d - Modfinder](#modfinder)
+- [Optional - I don't have a UnityModManager folder](#i-dont-have-a-unitymodmanager-folder)
+
 ## Step 1
 
 Subscribe to Toybox on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3107755014)
@@ -17,8 +27,7 @@ Pick 2a for the easiest, official method (broken).
 
 Pick 2b for a slightly complicated method.  
 
-~~Pick 2c for a more complicated method that might offer auto-updates.~~  
-This method won't be supported any longer. For another method with Auto-Updates (with simple setup on Windows) take a look at [this Steam Post](https://steamcommunity.com/workshop/discussions/18446744073709551615/4206994023679864569/?appid=2186680)  
+Pick 2c for a more complicated method that might offer auto-updates.
 
 Pick Modfinder step if you are completely unable to get any of the other steps to work
 
@@ -87,6 +96,17 @@ Open UnityModManager ingame by pressing CTRL+F10 (not Shift+F10, that's another 
 
 ***
 
+## Step 2c
+**_Have yet to write this part/take screenshots, see the linked Steam post for now_**
+For another method with Auto-Updates (with simple setup on Windows) take a look at [this Steam Post](https://steamcommunity.com/workshop/discussions/18446744073709551615/4206994023679864569/?appid=2186680)
+
+***
+
+## Modfinder
+Modfinder is a community made tool to install mods for Wotr and now RT. It is not a Workshop mod installer, but I am now including it in this guide people many many many many people can't follow this guide correctly. To download and use Modfinder, [follow this link](https://github.com/CasDragon/ModFinder/) and download this tool. Run the Modfinder.exe, and install Toybox by clicking the `Install` button next to Toybox's entry
+
+***
+
 ## I don't have a UnityModManager folder
 <details><summary>Click here to show/hide section!</summary>
 
@@ -117,9 +137,3 @@ Step 6:
 Continue on with the other instructions
 
 </details>
-
-***
-
-## Optional!
-# Modfinder
-Modfinder is a community made tool to install mods for Wotr and now RT. It is not a Workshop mod installer, but I am now including it in this guide people many many many many people can't follow this guide correctly. To download and use Modfinder, [follow this link](https://github.com/CasDragon/ModFinder/) and download this tool. Run the Modfinder.exe, and install Toybox by clicking the `Install` button next to Toybox's entry
