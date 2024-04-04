@@ -2,10 +2,9 @@
 
 - [Step 1 - Subscribing to the mod](#step-1)
 - [Step 2](#step-2)
-  - [Step 2a - Official Owlcat Installer (BROKEN RIGHT NOW)](#step-2a-this-is-currently-broken-for-those-in-the-steam-comments-who-dont-understand-what-broken-means-please-google-what-does-broken-mean-and-why-should-i-stop-saying-that-step-2a-doesnt-work-when-it-says-its-broken-in-the-guide)
+  - [Step 2a - Play](#step-2a)
   - [Step 2b - Manually Installation](#step-2b)
-  - [Step 2c - Experimental Workshop Integration](#step-2c)
-  - [Step 2d - Modfinder](#modfinder)
+  - [Step 2c - Modfinder](#modfinder)
 - [Optional - I don't have a UnityModManager folder](#i-dont-have-a-unitymodmanager-folder)
 
 ## Step 1
@@ -23,36 +22,17 @@ Subscribe to Toybox on [Steam Workshop](https://steamcommunity.com/sharedfiles/f
 ## Step 2
 Pick one (and **only** one) of the following installation methods.
 
-Pick 2a for the easiest, official method (broken).  
+Pick 2a for 99% of cases
 
-Pick 2b for a slightly complicated method.  
-
-Pick 2c for a more complicated method that might offer auto-updates.
+Pick 2b for issues with the mods not being installed correctly
 
 Pick Modfinder step if you are completely unable to get any of the other steps to work
 
 ***
 
-### Step 2a (THIS IS **_CURRENTLY_** BROKEN, for those in the Steam comments who don't understand what "broken" means, please Google "What does broken mean, and why should I stop saying that step 2a doesn't work when it says it's broken in the guide?")
-Using the official Steam Workshop Installer tool
-<details><summary>Click here to show/hide section!</summary>
+### Step 2a 
 
-Step 1:
-Open your game installation
-<a href="https://imgur.com/0HWx1sB"><img src="https://i.imgur.com/0HWx1sB.png" title="source: imgur.com" /></a>
-
-Step 2:
-Navigate to the folder that contains the manager, and open the manager (Green arrows mean double click, purple arrows are showing the next folder)
-<a href="https://imgur.com/lDhVRxv"><img src="https://i.imgur.com/lDhVRxv.png" title="source: imgur.com" /></a>
-
-Step 3:
-Checkmark the box next to Toybox in the program
-<a href="https://imgur.com/6pehDBV"><img src="https://i.imgur.com/6pehDBV.png" title="source: imgur.com" /></a>
-
-Step 4: 
-Boot up the game, and Toybox should be installed! Open the UMM (and thus Toybox menu) with `Ctrl` + `F10` **Note, you will need to do this every time you want to update Toybox**
-
-</details>
+Launch your game! As of 2023-04-04, the game should support auto installation of workshop mods! 
 
 ***
 
@@ -93,12 +73,6 @@ Boot up the game, and Toybox should be installed!  Open the UMM (and thus Toybox
 Open UnityModManager ingame by pressing CTRL+F10 (not Shift+F10, that's another Mod Manager). You should now see ToyBox. You can access its functionality by pressing the button with the three sliders on top of each other (right next to the www button).
 
 </details>
-
-***
-
-## Step 2c
-**_Have yet to write this part/take screenshots, see the linked Steam post for now_**
-For another method with Auto-Updates (with simple setup on Windows) take a look at [this Steam Post](https://steamcommunity.com/workshop/discussions/18446744073709551615/4206994023679864569/?appid=2186680)
 
 ***
 
