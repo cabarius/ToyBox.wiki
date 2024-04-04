@@ -19,6 +19,8 @@ Subscribe to Toybox on [Steam Workshop](https://steamcommunity.com/sharedfiles/f
 
 </details>
 
+***The following is left for informative purposes only. As of Game Update 1.1.52 Steam Workshop should automatically handle UMM and OTM mod installation after subscribing/unsubscribing.***
+
 ## Step 2
 Pick one (and **only** one) of the following installation methods.
 
