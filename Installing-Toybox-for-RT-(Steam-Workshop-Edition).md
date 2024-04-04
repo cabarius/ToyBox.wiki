@@ -1,7 +1,7 @@
 # Table of Contents
 
 - [Step 1 - Subscribing to the mod](#step-1)
-- [Step 2](#step-2)
+- [Step 2](#step-2-not-needed-for-game-versions-1152-or-newer)
   - [Step 2a - Play](#step-2a)
   - [Step 2b - Manually Installation](#step-2b)
   - [Step 2c - Modfinder](#modfinder)
