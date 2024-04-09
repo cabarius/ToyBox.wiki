@@ -11,7 +11,6 @@
 - [I forgot to do something in the story, and I want to use Toybox to fix it](#i-forgot-to-do-something-in-the-story-and-i-want-to-use-toybox-to-fix-it)
 - [How to I change portraits with Toybox](#how-do-i-use-toybox-to-change-portraits)
 - [Updating Toybox from below 1.5.2](#updating-toybox-from-before-version-152)
-- [Does Toybox let you change appearances/models/something visual](#does-toybox-let-you-change-appearancesmodelssomething-visual)
 - [How do I advance my origin to rank 2? (RT)](#how-do-i-advance-my-origin-to-rank-2-rt)
 - [Can Toybox remove the party size limit?](#can-toybox-remove-the-party-size-limit)
 - [How do I add items to my inventory](#how-do-i-add-items-to-my-inventory)
@@ -130,20 +129,10 @@ Bug Dragon on Discord if you need screenshots, because I haven't gotten around t
 
 </details>
 
-### Does Toybox let you change appearances/models/something visual
-Or, will you consider adding that as feature?
-<details open><summary>Click here to open/close section!</summary>
-
-No
-![Untitled](https://github.com/cabarius/ToyBox/assets/91767316/645e01ed-610a-4b65-b92d-73af9be94b6b)
-
-</details>
-
 ### How do I advance my origin to rank 2? (RT)
 <details open><summary>Click here to open/close section!</summary>
 
-You don't, use the `Party` tab -> `Stats` subsection to make changes to your stats
-![Untitled](https://github.com/cabarius/ToyBox/assets/91767316/645e01ed-610a-4b65-b92d-73af9be94b6b)
+You currently can not, use the `Party` tab -> `Stats` subsection to make changes to your stats
 
 </details>
 
