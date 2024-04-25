@@ -11,7 +11,6 @@
 - [I forgot to do something in the story, and I want to use Toybox to fix it](#i-forgot-to-do-something-in-the-story-and-i-want-to-use-toybox-to-fix-it)
 - [How to I change portraits with Toybox](#how-do-i-use-toybox-to-change-portraits)
 - [Updating Toybox from below 1.5.2](#updating-toybox-from-before-version-152)
-- [How do I advance my origin to rank 2? (RT)](#how-do-i-advance-my-origin-to-rank-2-rt)
 - [Can Toybox remove the party size limit?](#can-toybox-remove-the-party-size-limit)
 - [How do I add items to my inventory](#how-do-i-add-items-to-my-inventory)
 
@@ -109,14 +108,12 @@ Every save (meaning the `.zks` archive) contains a history file which also track
 <details open><summary>Click here to open/close section!</summary>
 
 1. If using custom portraits, put them in the portrait directory of your game
-2. (RT only) Have the `Apply Bug Fixes` option toggled on
-  * ![image](https://github.com/cabarius/ToyBox/assets/91767316/d8982716-015d-49b0-8c27-19ec294589ec)
 
-3. Go to the `Party` tab, select the character's `Stats` subtab, and enter the portrait ID of the new portrait. If you don't know it, click the arrow next to `List found Portraits`
-  * ![image](https://github.com/cabarius/ToyBox/assets/91767316/e42e7915-10f1-4474-8f4b-dd489b827f41)
+2. Go to the `Party` tab, select the character's `Stats` subtab, and toggle either the Custom Portrait Picker (if you are using a custom portrait) or the Blueprint Portrait Picker
+  * ![2024-04-25 09 38 56 - Warhammer 40000 Rogue Trader](https://github.com/cabarius/ToyBox/assets/91767316/5b7d2f18-af2d-4c2b-8904-8c394cbba912)
 
-4. Click the `Change Portrait` button
-5. Save and reload your save so that all the images change correctly
+3. Find the Portrait you want, and click the `Change Portrait` button
+4. Save and reload your save so that all the images change correctly
 
 </details>
 
@@ -126,13 +123,6 @@ Every save (meaning the `.zks` archive) contains a history file which also track
 Toybox changed it's name so it is technically 2 separate mods in UMM, so you updated correctly. Run the game once with both installed, so the settings transfer over, and then close the game and uninstall the one complaining about an update
 
 Bug Dragon on Discord if you need screenshots, because I haven't gotten around to doing them yet 
-
-</details>
-
-### How do I advance my origin to rank 2? (RT)
-<details open><summary>Click here to open/close section!</summary>
-
-You currently can not, use the `Party` tab -> `Stats` subsection to make changes to your stats
 
 </details>
 
