@@ -2,7 +2,7 @@
 <details open><summary>Click here to open/close section!</summary>
 
 - [Why is my character level 0?](#why-is-my-character-level-0)
-- [Why is <companion> considered the main character all of a sudden?](#why-is-companion-considered-the-main-character-all-of-a-sudden)
+- [Why is <companion> considered the main character all of a sudden?](#why-is-one-of-the-companions-considered-the-main-character-all-of-a-sudden)
 - [Can I teleport to the skeleton merchant with Toybox?](#can-i-teleport-to-the-skeleton-merchant-with-toybox)
 - [Where are these Log files I'm being asked for?](#where-are-these-log-files-im-being-asked-for)
 - [How do I add a feat or ability to a character](#how-do-i-add-a-featability-to-a-character)
