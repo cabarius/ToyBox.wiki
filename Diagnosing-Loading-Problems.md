@@ -49,7 +49,7 @@ Steps to figure out why your game won't load to the main menu
 2. When looking at your logs, if the error says it can't find a GUID, that likely means you are missing a mod that created a save dependency. 
     * (If the image isn't legible, please right click it and click "view image" for increased size)
 ![error-guid](https://user-images.githubusercontent.com/91767316/228366287-70a9c9dd-7a5b-453e-9d04-2912c3da6082.png)
-    * WRATH ONLY   We have a [list of known blueprint GUIDs here](https://github.com/WittleWolfie/OwlcatModdingWiki/wiki/Blueprint-GUID-Database), where you can use `CTRL + F` to search for the GUID. Be advised, not all mods are included on this list
+    * WRATH ONLY   We have a [list of known blueprint GUIDs here](https://raw.githubusercontent.com/alterasc/alterasc.github.io/main/all_blueprints.txt), where you can use `CTRL + F` to search for the GUID. Be advised, not all mods are included on this list
 
 
 
