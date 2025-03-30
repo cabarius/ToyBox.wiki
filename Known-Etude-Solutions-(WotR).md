@@ -139,3 +139,17 @@ In the Etude Viewer:
 Credit to this [Reddit post](https://old.reddit.com/r/Pathfinder_Kingmaker/comments/13drze7/how_to_get_ciar_lich_path_with_toybox_in_act_4/)
 
 </details>
+
+### Recruit Berenguer / Berengar on the Angel mythic path in Act 4 if you missed him in Act 3
+<details> <summary>Click here!</summary>
+
+In the Search 'n Pick:
+
+1. Search for 'Rogue Paladin SE3', then click Teleport.
+2. Play the encounter dialogue out as normal, use Diplomacy to recruit him.
+3. Exit the area, this will put you on the chapter 3 global map. You can go see him praying at the temple in Drezen, although you probably can't talk to him (maybe because the game thinks you're in Act 4 and his dialogue depends on the act).
+4. Under AreaEntry, search for 'Nexus_Enter' and then Teleport.
+5. Berenguer should be standing there across the Hand, and you should be able to talk to him as normal, and send him on his mission in Act 4.
+
+
+</details>
