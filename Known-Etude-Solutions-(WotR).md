@@ -145,7 +145,8 @@ Credit to this [Reddit post](https://old.reddit.com/r/Pathfinder_Kingmaker/comme
 
 In the Search 'n Pick:
 
-1. Search for 'Rogue Paladin SE3', then click Teleport.
+1. Search for 'Rogue Paladin SE3', then click Teleport (either the BlueprintArea or the BluePrintAreaEnterPoint).
+Note: This might require you to have already done his first encounters before, which should be SE1 and SE2.
 2. Play the encounter dialogue out as normal, use Diplomacy to recruit him.
 3. Exit the area, this will put you on the chapter 3 global map. You can go see him praying at the temple in Drezen, although you probably can't talk to him (maybe because the game thinks you're in Act 4 and his dialogue depends on the act).
 4. Under AreaEntry, search for 'Nexus_Enter' and then Teleport.
