@@ -152,5 +152,7 @@ Note: This might require you to have already done his first encounters before, w
 4. Under AreaEntry, search for 'Nexus_Enter' and then Teleport.
 5. Berenguer should be standing there across the Hand, and you should be able to talk to him as normal, and send him on his mission in Act 4.
 
+Credit to noamto
+
 
 </details>
