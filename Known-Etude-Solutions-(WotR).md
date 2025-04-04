@@ -64,7 +64,7 @@ You need to arrive at Threshold at 16-21 Gozran, either 4716 or 4717 year.
 
 All these etudes need to be started (either by you manually, or what you have done in the game)
 _**Etudes**_
-* `StitchisFreeFromFleshmarket`
+* `StitchIsFreedFromFleshMarker`
 * `PlayerKnowsThatAreeluCaresABoutStitch`
 * `TE_FakeYaniel`
 * `TE_LexiconTrue`
